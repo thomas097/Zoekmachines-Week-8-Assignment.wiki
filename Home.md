@@ -8,9 +8,9 @@
 ---
 
 ## Table of Contents  
-[1. Google-like Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/BasicSearch)  
-[2. Advanced Search with Fields](page)  
-[3. Query as Word Cloud](page)  
-[4. Timeline](page)  
-[5. Faceted Search](page)  
-[6. Evaluation](page)  
+[1. Google-like Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP)  
+[2. Advanced Search with Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields)  
+[3. Query as Word Cloud](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Queries-as-WordClouds)  
+[4. Timeline](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline)  
+[5. Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search)  
+[6. Evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)  
