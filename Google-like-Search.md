@@ -1,1 +1,0 @@
-Here we explain our basic search capabilities.
