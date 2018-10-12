@@ -2,7 +2,7 @@
 
 ---
 
-**Names**: David Wessels (...), Nathan de Bruijn (...), Thomas Bellucci (11257245)<br>
+**Names**: David Wessels (11323272), Nathan de Bruijn (11030399), Thomas Bellucci (11257245)<br>
 **Slides**: [presentation](presentation_link)
 
 ---
