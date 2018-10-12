@@ -1,1 +1,5 @@
-Representing the queries as wordclouds
+**Introduction**:
+
+**Examples**:
+
+**Evaluation**:
