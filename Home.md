@@ -8,7 +8,7 @@
 ---
 
 ## Table of Contents  
-[1. Google-like Search](Basic Search)  
+[1. Google-like Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/BasicSearch)  
 [2. Advanced Search with Fields](page)  
 [3. Query as Word Cloud](page)  
 [4. Timeline](page)  
