@@ -227,3 +227,31 @@ Judge 2:
     <td>NR</td>
   </tr>
 </table>
+
+<table class="tg">
+  <tr>
+    <th class="tg-s268"></th>
+    <th class="tg-s268">Judge 1</th>
+    <th class="tg-s268"></th>
+    <th class="tg-0lax"></th>
+  </tr>
+  <tr>
+    <td class="tg-s268"> Judge 2</td>
+    <td class="tg-s268"></td>
+    <td class="tg-s268">Rel</td>
+    <td class="tg-0lax">Non Rel</td>
+  </tr>
+  <tr>
+    <td class="tg-s268"></td>
+    <td class="tg-s268">Rel</td>
+    <td class="tg-s268">8</td>
+    <td class="tg-0lax">2</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"></td>
+    <td class="tg-0lax">Non Rel</td>
+    <td class="tg-0lax">3</td>
+    <td class="tg-0lax">38</td>
+  </tr>
+</table>
+Kappascore Judges: 
