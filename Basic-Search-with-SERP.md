@@ -1,7 +1,27 @@
 **Introduction**: 
+In this section we describe the basic layout, workings and SERP of the Moogle search engine. 
 
-Implementing a Google-like search engine with a basic search engine result page (SERP)
+**Layout and search capabilities**:
+Our search engine consists of three main parts: the homepage, the SERP and the song pages. On the homepage, three search fields can be used to start the search interaction (figure 1): a field for the artist, the song lyrics and the song title, respectively. More on how these fields can be used and how they are implemented in section 2 on [Advanced Search with Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields).
 
-**Examples**:
+![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/Selection_037.png)<br>
+**Figure 1**: The homepage consisting of three search fields. These fields can be used all at once or separately (that is, not all fields have to be filled to start the search). Filling in two fields is also allowed.<br>
 
-**Evaluation**:
+Suggestions for documents are shown to the user while typing the query (will be updated with each full word). By clicking on one of these suggestions, you will be directed to a 'song page' where the song and all its attributes are shown in full (figure 2).
+
+![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/Selection_038.png)<br>
+**Figure 2**: The song page containing all information about a song (artist, genre, release year, etc.) as a result of clicking a suggestion from the homepage.
+
+Alternatively, if the desired song is not immediately shown by the suggestions, it is possible to submit the query (or queries) by pressing the submit button (magnifying glass symbol) This will lead to the search engine result page (figure 3). 
+
+![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/Selection_040.png)<br>
+**Figure 3**: The search engine result page. Note that the second result has been expanded to show how the document is displayed on the page.
+
+On the SERP, ten song titles are displayed as a Google-like results list. Their ranking is determined by various collection statistics within the index created by elastic search. Exact details on our influences on ranking are given in section 2 as well.<br>
+Clicking on the song title will expand the song document and show the full lyrics of the songs (instead of just the snippet). By clicking on it again, it will be retracted. We have opted for this approach (as opposed to a redirect to a song-document page as we did with the suggestions) because this would allow the user to find results more quickly: the user can read the lyrics of some song, inspect it and get it out of the way quickly if he/she deems it irrelevant.
+
+Each song hit (as in query hit) is represented by the name of the artist or band, the song title, its year of release, its genre (e.g. 'pop' or 'rock') and a small snippet. This snippet is created on-the-fly by the search engine and contains a subset of the lyrics with the largest number of query terms.<br> 
+Additionally, a bar with query statistics is shown. By clicking this bar, a timeline will be displayed together with a word cloud which represents what the collections of songs has to say about the query. For more details I refer you to section [3. Query Results as Word Cloud](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Queries-as-WordClouds) and [4. Timeline](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline) which covers these in detail.<br>
+Also, as shown in figure 3, an additional section of the SERP is devoted to faceted searcg which can be used to filter the results. More on this in section [5. Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search).
+
+**Evaluation**: It works???????
