@@ -248,7 +248,7 @@ Judge 2:
     <td class="tg-s268"></td>
     <td class="tg-s268">Rel</td>
     <td class="tg-s268">9</td>
-    <td class="tg-0lax">2</td>
+    <td class="tg-0lax">1</td>
   </tr>
   <tr>
     <td class="tg-0lax"></td>
