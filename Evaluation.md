@@ -46,6 +46,7 @@ In this section we evaluate our search engine. This is done by some different me
 **Results**:
 <table class="tg">
   <tr>
+    <th></th>
     <th>Q1</th>
     <th>Q2</th>
     <th>Q3</th>
