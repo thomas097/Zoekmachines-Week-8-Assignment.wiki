@@ -256,6 +256,7 @@ Judge 2:
     <td class="tg-0lax">3</td>
     <td class="tg-0lax">38</td>
   </tr>
-</table>
+</table><br>
+
+The Kappa score for the judges is (P_A-P_E)/(1-P_E) = <br>
 P_A = <br>
-The Kappa score for the judges is (P_A-P_E)/(1-P_E) = 
