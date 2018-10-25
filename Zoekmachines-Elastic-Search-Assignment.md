@@ -28,9 +28,8 @@ Using Elastic Search to index the '380,000+ lyrics from MetroLyrics' data set fr
 
 ---
 
-An in-depth explanation of each part of the search engine can be found on the following pages:
-
 ## Table of Contents  
+An in-depth explanation of each part of the search engine can be found on the following pages:
 [1. Google-like Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP)  
 [2. Advanced Search with Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields)  
 [3. Query Results as Word Cloud](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Queries-as-WordClouds)  
