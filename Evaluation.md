@@ -267,5 +267,8 @@ P_E = P(rel)^2 + P(non)^2 = 0.21^2 + 0.79^2 = 0.6682
 
 Cohen's kappa score is used in statistics to measure inter-rate agreements between judges. We used two judges to evaluate our search engine, by judging the top ten results being relevant or non relevant. This can be seen in the results. These results are used to calculate the kappa score, which became 0.81. This number is pretty high, so there can be concluded that the results are pretty common and are not biased.
 
-**Precision, Recall**:<br>
+**Precision**:<br>
 For these measurements we used the relevancy data of judge 2. 
+
+Precision: 11/39
+MAP-score:
