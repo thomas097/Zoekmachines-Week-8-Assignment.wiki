@@ -258,14 +258,14 @@ Judge 2:
   </tr>
 </table><br>
 
-**Kappa Score**:
+**Kappa Score**:<br>
 The Kappa score for the judges is (P_A-P_E)/(1-P_E) = (0.94-0.6682)/1-0.6682) = 0.8192<br>
 P_A = (9 + 38)/50 = 47/50 = 0.94 <br>
 P(rel) = (11 + 10)/100 = 21/100 = 0.21<br>
 P(non) = (39 + 40)/100 = 79/100 = 0.79<br>
 P_E = P(rel)^2 + P(non)^2 = 0.21^2 + 0.79^2 = 0.6682
-
+<br>
 Cohen's kappa score is used in statistics to measure inter-rate agreements between judges. We used two judges to evaluate our search engine, by judging the top ten results being relevant or non relevant. This can be seen in the results. These results are used to calculate the kappa score, which became 0.81. This number is pretty high, so there can be concluded that the results are pretty common and are not biased.
 
-**Precision, Recall**:
+**Precision, Recall**:<br>
 For these measurements we used the relevancy data of judge 2. 
