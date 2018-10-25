@@ -253,7 +253,7 @@ Judge 2:
   <tr>
     <td class="tg-0lax"></td>
     <td class="tg-0lax">Non Rel</td>
-    <td class="tg-0lax">3</td>
+    <td class="tg-0lax">2</td>
     <td class="tg-0lax">38</td>
   </tr>
 </table><br>
