@@ -4,11 +4,11 @@ In this section we evaluate our search engine. This is done by some different me
 
 **Queries**:
 &lt;topic number="16"  >
-#     &lt;query>arizona game and fish&lt;/query>
-#     &lt;description>I'm looking for information about fishing and hunting
-#     in Arizona.
-#     &lt;/description>
-# &lt;/topic>
+     &lt;query>arizona game and fish&lt;/query>
+     &lt;description>I'm looking for information about fishing and hunting
+     in Arizona.
+     &lt;/description>
+&lt;/topic>
 
 '''
 <topic number="1">
