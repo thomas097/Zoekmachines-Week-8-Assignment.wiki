@@ -2,17 +2,18 @@
 
 ---
 
-**Names**: 
-David Wessels (11323272), 
-Nathan de Bruijn (11030399), 
-Thomas Bellucci (11257245), 
+**Names**:<br>
+David Wessels (11323272), <br>
+Nathan de Bruijn (11030399), <br>
+Thomas Bellucci (11257245), <br>
 Tim Frohlich (11233982)<br>
+
 **Slides**: [presentation](presentation_link)
 
 ---
 
 ## TL;DR
-Using Elastic Search to index the 380,000+ lyrics from MetroLyrics data set from Kaggle. The MetroLyrics data set contains for each of 380.000 songs attributes such as title, artist, genre, year and lyrics. Additionally, Wikipedia has been scraped to obtain links for (popular) songs.
+Using Elastic Search to index the '380,000+ lyrics from MetroLyrics' data set from Kaggle. This data set contains information about 380.000+ songs together with attributes such as title, artist/band name, genre, year and lyrics. (Popular) songs have been augmented with Wikipedia URLs to enable the user to find more information about the songs.
 
 ---
 
@@ -22,8 +23,8 @@ Using Elastic Search to index the 380,000+ lyrics from MetroLyrics data set from
 * wordcloud 
 * matplotlib
 * elasticsearch
-2. Run _metrolyrics_to_index.py_ in the _indexing_ folder (this ensures that you have the data into the correct index in elastic search).
-3. run routes.py (i.e. the Flask demo)
+2. Run _metrolyrics_to_index.py_ in the _indexing_ folder (this ensures that the data set is correctly loaded as an index into elastic search).
+3. Run routes.py (Flask demo)
 
 ---
 
