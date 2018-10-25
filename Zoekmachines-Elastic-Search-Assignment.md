@@ -13,12 +13,12 @@ Tim Frohlich (11233982)<br>
 ---
 
 ## TL;DR
-Using Elastic Search to index the '380,000+ lyrics from MetroLyrics' data set from Kaggle. This data set contains information about 380.000+ songs together with attributes such as title, artist/band name, genre, year and lyrics. (Popular) songs have been augmented with Wikipedia URLs to enable the user to find more information about the songs.
+This wiki contains all information on the Moogle search engine created as part of the course Zoekmachines. In this project we use Elastic Search to index the '380,000+ lyrics from MetroLyrics' data set from Kaggle. This data set contains information about 380.000+ songs together with attributes such as title, artist/band name, genre, year and lyrics. (Popular) songs have been augmented with Wikipedia URLs to enable the user to find more information about the songs when available.
 
 ---
 
-## Usage
-1. make sure the following dependencies have been installed (using pip3 install \<name\>):
+## Demo Usage
+1. Make sure the following dependencies have been installed (using pip3 install \<name\>):
 * flask
 * wordcloud 
 * matplotlib
@@ -29,7 +29,7 @@ Using Elastic Search to index the '380,000+ lyrics from MetroLyrics' data set fr
 ---
 
 ## Table of Contents  
-An in-depth explanation of each part of the search engine can be found on the following pages:<br>
+An in-depth explanation of each part of the search engine (that is each question of the assignment) can be found on the following pages:<br>
 [1. Google-like Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP)  
 [2. Advanced Search with Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields)  
 [3. Query Results as Word Cloud](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Queries-as-WordClouds)  
