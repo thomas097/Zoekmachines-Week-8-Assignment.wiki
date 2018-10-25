@@ -19,6 +19,8 @@ Using Elastic Search to index the _380,000+ lyrics from MetroLyrics_ data set fr
 2. Run _metrolyrics_to_index.py_ in the _indexing_ folder (this ensures that you have the data into the correct index in elastic search).
 3. run routes.py (i.e. the Flask demo)
 
+An in-depth explanation of each part of the search engine can be found on the following pages:
+
 ## Table of Contents  
 [1. Google-like Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP)  
 [2. Advanced Search with Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields)  
