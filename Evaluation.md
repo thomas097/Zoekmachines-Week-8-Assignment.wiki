@@ -3,7 +3,7 @@
 In this section we evaluate our search engine. This is done by some different measures, asked two judges to asses the results of our search engine based on 5 queries. These queries are based on lyrics and we hope to find the right artists with it.
 
 **Queries**:
-<topic number="1">
+\<topic number="1">\\
     <query>
     	Lose yourself mom's spaghetti
     </query>
