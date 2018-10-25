@@ -53,6 +53,7 @@ In this section we evaluate our search engine. This is done by some different me
     <th>Q5</th>
   </tr>
   <tr>
+    <td>1</td>
     <td>NR</td>
     <td>R</td>
     <td>NR</td>
@@ -60,6 +61,7 @@ In this section we evaluate our search engine. This is done by some different me
     <td>NR</td>
   </tr>
   <tr>
+    <td>2</td>
     <td>NR</td>
     <td>NR</td>
     <td>NR</td>
@@ -67,6 +69,7 @@ In this section we evaluate our search engine. This is done by some different me
     <td>NR</td>
   </tr>
   <tr>
+    <td>3</td>
     <td>NR</td>
     <td>R</td>
     <td>NR</td>
@@ -74,6 +77,7 @@ In this section we evaluate our search engine. This is done by some different me
     <td>NR</td>
   </tr>
   <tr>
+    <td>4</td>
     <td>R</td>
     <td>R</td>
     <td>NR</td>
@@ -81,6 +85,7 @@ In this section we evaluate our search engine. This is done by some different me
     <td>NR</td>
   </tr>
   <tr>
+    <td>5</td>
     <td>R</td>
     <td>NR</td>
     <td>NR</td>
@@ -88,6 +93,7 @@ In this section we evaluate our search engine. This is done by some different me
     <td>R</td>
   </tr>
   <tr>
+    <td>6</td>
     <td>R</td>
     <td>NR</td>
     <td>NR</td>
@@ -95,6 +101,7 @@ In this section we evaluate our search engine. This is done by some different me
     <td>R</td>
   </tr>
   <tr>
+    <td>7</td>
     <td>NR</td>
     <td>NR</td>
     <td>NR</td>
@@ -102,6 +109,7 @@ In this section we evaluate our search engine. This is done by some different me
     <td>NR</td>
   </tr>
   <tr>
+    <td>8</td>
     <td>NR</td>
     <td>NR</td>
     <td>NR</td>
@@ -109,11 +117,19 @@ In this section we evaluate our search engine. This is done by some different me
     <td>NR</td>
   </tr>
   <tr>
+    <td>9</td>
     <td>NR</td>
     <td>R</td>
     <td>NR</td>
     <td>NR</td>
     <td>NR</td>
   </tr>
-
+  <tr>
+    <td>10</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+  </tr>
 </table>
