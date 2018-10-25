@@ -22,6 +22,6 @@ Clicking on the song title will expand the song document and show the full lyric
 
 Each song hit (as in query hit) is represented by the name of the artist or band, the song title, its year of release, its genre (e.g. 'pop' or 'rock') and a small snippet. This snippet is created on-the-fly by the search engine and contains a subset of the lyrics with the largest number of query terms.<br> 
 Additionally, a bar with query statistics is shown. By clicking this bar, a timeline will be displayed together with a word cloud which represents what the collections of songs has to say about the query. For more details I refer you to section [3. Query Results as Word Cloud](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Queries-as-WordClouds) and [4. Timeline](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline) which covers these in detail.<br>
-Also, as shown in figure 3, an additional section of the SERP is devoted to faceted searcg which can be used to filter the results. More on this in section [5. Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search).
+Also, as shown in figure 3, an additional section of the SERP is devoted to faceted search which can be used to narrow down the results. More on this in section [5. Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search).
 
 **Evaluation**: It works???????
