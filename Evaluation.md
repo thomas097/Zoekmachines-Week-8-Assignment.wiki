@@ -254,4 +254,5 @@ Judge 2:
     <td class="tg-0lax">38</td>
   </tr>
 </table>
-Kappascore Judges: 
+*Kappascore Judges: *
+Kappa score is measured with the formula 
