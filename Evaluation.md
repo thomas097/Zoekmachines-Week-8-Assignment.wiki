@@ -258,5 +258,8 @@ Judge 2:
   </tr>
 </table><br>
 
-The Kappa score for the judges is (P_A-P_E)/(1-P_E) = <br>
-P_A = <br>
+The Kappa score for the judges is (P_A-P_E)/(1-P_E) = (0.94-0.6682)/1-0.6682) = 0.8192<br>
+P_A = (9 + 38)/50 = 47/50 = 0.94 <br>
+P(rel) = (11 + 10)/100 = 21/100 = 0.21<br>
+P(non) = (39 + 40)/100 = 79/100 = 0.79<br>
+P_E = P(rel)^2 + P(non)^2 = 0.21^2 + 0.79^2 = 0.6682
