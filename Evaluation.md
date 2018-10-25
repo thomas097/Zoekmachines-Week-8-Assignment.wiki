@@ -30,21 +30,17 @@ In this section we evaluate our search engine. This is done by some different me
 &lt;topic number="4"  >
     &lt;query>Zij gelooft in mij&lt;/query>
     &lt;description>
-        Looking for a specific song called "sandstorm" from Darude (level: harder).
+        Looking for a song called "Zij gelooft in mij" by Andre Hazes (level: hardest).
+    &lt;/description>
+&lt;/topic>
+
+&lt;topic number="5"  >
+    &lt;query>Run with us&lt;/query>
+    &lt;description>
+        Looking to find the song from 2pac called "thug love" (level: hardest).
     &lt;/description>
 &lt;/topic>
 
 </pre>
-
-
-
-<topic number="5">
-    <query>
-    	Run with us
-    </query>
-    <description>
-    	Looking to find the song from 2pac called "thug love" (level: hardest).
-    </description>
-</topic>
 
 **Evaluation**:
