@@ -11,7 +11,7 @@
 Using Elastic Search to index the _380,000+ lyrics from MetroLyrics_ data set from _Kaggle_. The MetroLyrics data set contains for each of 380.000 songs attributes such as title, artist, genre, year and lyrics. Additionally, _Wikipedia_ has been scraped to obtain links for (popular) songs.
 
 ## Usage
-1. make sure the following dependencies have been installed (using pip3 install <name>):
+1. make sure the following dependencies have been installed (using pip3 install \<name\>):
 * flask
 * wordcloud 
 * matplotlib
