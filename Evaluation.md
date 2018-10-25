@@ -4,32 +4,22 @@ In this section we evaluate our search engine. This is done by some different me
 
 **Queries**:
 <pre>
-&lt;topic number="6"  >
-    &lt;query>kcs&lt;/query>
-    &lt;description>Find information on the Kansas City Southern railroad.
+&lt;topic number="1"  >
+    &lt;query>Lose yourself mum's spaghetti&lt;/query>
+    &lt;description>A simple query in which we are looking for the various versions of
+    the song "lose yourself" by Eminem (Level: easy).
     &lt;/description>
 
 &lt;/topic>
 
-&lt;topic number="16"  >
-    &lt;query>arizona game and fish&lt;/query>
-    &lt;description>I'm looking for information about fishing and hunting
-    in Arizona.
+&lt;topic number="2"  >
+    &lt;query>See your halo&lt;/query>
+    &lt;description>A more difficult query (single word) in which we are looking for 
+    	various versions of Beyonce's halo from lyrics only (Level: harder).
     &lt;/description>
 &lt;/topic>
 </pre>
 
-'''
-<topic number="1">
-    <query>
-    	Lose yourself mom's spaghetti
-    </query>
-    <description>
-    	A simple query in which we are looking for the various versions of
-    	the song "lose yourself" by Eminem (Level: easy).
-    </description>
-</topic>
-'''
 
 <topic number="2">
     <query>
