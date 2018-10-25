@@ -5,7 +5,7 @@ In this section we evaluate our search engine. This is done by some different me
 **Queries**:
 <pre>
 &lt;topic number="1"  >
-    &lt;query>Lose yourself mum's spaghetti&lt;/query>
+    &lt;query>Lose yourself mom's spaghetti&lt;/query>
     &lt;description>
         A simple query in which we are looking for the various versions of the song "lose yourself" by 
         Eminem (Level: easy).
