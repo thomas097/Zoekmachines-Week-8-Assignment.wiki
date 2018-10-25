@@ -59,83 +59,83 @@ Judge 1: \n
   </tr>
   <tr>
     <td>1</td>
-    <td>NR</td>
+    <td>N</td>
     <td>R</td>
-    <td>NR</td>
+    <td>N</td>
     <td>R</td>
-    <td>NR</td>
+    <td>N</td>
   </tr>
   <tr>
     <td>2</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
   </tr>
   <tr>
     <td>3</td>
-    <td>NR</td>
+    <td>N</td>
     <td>R</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
   </tr>
   <tr>
     <td>4</td>
     <td>R</td>
     <td>R</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
   </tr>
   <tr>
     <td>5</td>
     <td>R</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
     <td>R</td>
   </tr>
   <tr>
     <td>6</td>
     <td>R</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
     <td>R</td>
   </tr>
   <tr>
     <td>7</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
   </tr>
   <tr>
     <td>8</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
   </tr>
   <tr>
     <td>9</td>
-    <td>NR</td>
-    <td>R</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
+    <td>N</td>
+    <td>R/td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
   </tr>
   <tr>
     <td>10</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
   </tr>
 </table>
 
@@ -151,83 +151,83 @@ Judge 2:
   </tr>
   <tr>
     <td class="tg-s268">1</td>
-    <td class="tg-s268">NR</td>
+    <td class="tg-s268">N</td>
     <td class="tg-s268">R</td>
-    <td class="tg-s268">NR</td>
+    <td class="tg-s268">N</td>
     <td class="tg-s268">R</td>
-    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">N</td>
   </tr>
   <tr>
     <td class="tg-s268">2</td>
-    <td class="tg-s268">NR</td>
+    <td class="tg-s268">N</td>
     <td class="tg-s268">R</td>
-    <td class="tg-s268">NR</td>
-    <td class="tg-s268">NR</td>
-    <td class="tg-0lax">NR</td>
+    <td class="tg-s268">N</td>
+    <td class="tg-s268">N</td>
+    <td class="tg-0lax">N</td>
   </tr>
   <tr>
     <td class="tg-s268">3</td>
-    <td class="tg-s268">NR</td>
+    <td class="tg-s268">N</td>
     <td class="tg-s268">R</td>
-    <td class="tg-s268">NR</td>
-    <td class="tg-s268">NR</td>
-    <td class="tg-0lax">NR</td>
+    <td class="tg-s268">N</td>
+    <td class="tg-s268">N</td>
+    <td class="tg-0lax">N</td>
   </tr>
   <tr>
     <td class="tg-0lax">4</td>
     <td class="tg-0lax">R</td>
     <td class="tg-0lax">R</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
   </tr>
   <tr>
     <td class="tg-0lax">5</td>
     <td class="tg-0lax">R</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
     <td class="tg-0lax">R</td>
   </tr>
   <tr>
     <td class="tg-0lax">6</td>
     <td class="tg-0lax">R</td>
     <td class="tg-0lax">R</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
     <td class="tg-0lax">R</td>
   </tr>
   <tr>
     <td class="tg-0lax">7</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
   </tr>
   <tr>
     <td class="tg-0lax">8</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
-    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">N</td>
   </tr>
   <tr>
     <td>9</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
   </tr>
   <tr>
     <td>10</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
-    <td>NR</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
   </tr>
 </table>
 
