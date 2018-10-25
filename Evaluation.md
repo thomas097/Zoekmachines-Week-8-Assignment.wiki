@@ -47,7 +47,7 @@ In this section we evaluate our search engine. This is done by some different me
 </pre>
 
 **Results**:
-Judge 1: \n
+Judge 1:<br>
 <table class="tg">
   <tr>
     <th></th>
@@ -124,7 +124,7 @@ Judge 1: \n
   <tr>
     <td>9</td>
     <td>N</td>
-    <td>R/td>
+    <td>R</td>
     <td>N</td>
     <td>N</td>
     <td>N</td>
