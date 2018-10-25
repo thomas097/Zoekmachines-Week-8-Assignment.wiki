@@ -257,5 +257,5 @@ Judge 2:
     <td class="tg-0lax">38</td>
   </tr>
 </table>
-*Kappascore Judges: *
-Kappa score is measured with the formula 
+P_A = <br>
+The Kappa score for the judges is (P_A-P_E)/(1-P_E) = 
