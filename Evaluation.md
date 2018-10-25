@@ -44,6 +44,7 @@ In this section we evaluate our search engine. This is done by some different me
 </pre>
 
 **Results**:
+Judge 1:
 <table class="tg">
   <tr>
     <th></th>
@@ -121,6 +122,98 @@ In this section we evaluate our search engine. This is done by some different me
     <td>9</td>
     <td>NR</td>
     <td>R</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+  </tr>
+</table>
+
+Judge 2:
+<table class="tg">
+  <tr>
+    <th class="tg-s268"></th>
+    <th class="tg-s268">Q1</th>
+    <th class="tg-s268">Q2</th>
+    <th class="tg-s268">Q3</th>
+    <th class="tg-s268">Q4</th>
+    <th class="tg-0lax">Q5</th>
+  </tr>
+  <tr>
+    <td class="tg-s268">1</td>
+    <td class="tg-s268">NR</td>
+    <td class="tg-s268">R</td>
+    <td class="tg-s268">NR</td>
+    <td class="tg-s268">R</td>
+    <td class="tg-0lax">NR</td>
+  </tr>
+  <tr>
+    <td class="tg-s268">2</td>
+    <td class="tg-s268">NR</td>
+    <td class="tg-s268">R</td>
+    <td class="tg-s268">NR</td>
+    <td class="tg-s268">NR</td>
+    <td class="tg-0lax">NR</td>
+  </tr>
+  <tr>
+    <td class="tg-s268">3</td>
+    <td class="tg-s268">NR</td>
+    <td class="tg-s268">R</td>
+    <td class="tg-s268">NR</td>
+    <td class="tg-s268">NR</td>
+    <td class="tg-0lax">NR</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">4</td>
+    <td class="tg-0lax">R</td>
+    <td class="tg-0lax">R</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">5</td>
+    <td class="tg-0lax">R</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">R</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">6</td>
+    <td class="tg-0lax">R</td>
+    <td class="tg-0lax">R</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">R</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">7</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">8</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+    <td class="tg-0lax">NR</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td>NR</td>
+    <td>NR</td>
     <td>NR</td>
     <td>NR</td>
     <td>NR</td>
