@@ -43,4 +43,77 @@ In this section we evaluate our search engine. This is done by some different me
 
 </pre>
 
-**Evaluation**:
+**Results**:
+<table class="tg">
+  <tr>
+    <th>Q1</th>
+    <th>Q2</th>
+    <th>Q3</th>
+    <th>Q4</th>
+    <th>Q5</th>
+  </tr>
+  <tr>
+    <td>NR</td>
+    <td>R</td>
+    <td>NR</td>
+    <td>R</td>
+    <td>NR</td>
+  </tr>
+  <tr>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+  </tr>
+  <tr>
+    <td>NR</td>
+    <td>R</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+  </tr>
+  <tr>
+    <td>R</td>
+    <td>R</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+  </tr>
+  <tr>
+    <td>R</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>R</td>
+  </tr>
+  <tr>
+    <td>R</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>R</td>
+  </tr>
+  <tr>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+  </tr>
+  <tr>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+  </tr>
+  <tr>
+    <td>NR</td>
+    <td>R</td>
+    <td>NR</td>
+    <td>NR</td>
+    <td>NR</td>
+  </tr>
+
+</table>
