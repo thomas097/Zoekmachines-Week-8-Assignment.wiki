@@ -24,7 +24,7 @@ Using Elastic Search to index the '380,000+ lyrics from MetroLyrics' data set fr
 * matplotlib
 * elasticsearch
 2. Run _metrolyrics_to_index.py_ in the _indexing_ folder (this ensures that the data set is correctly loaded as an index into elastic search).
-3. Run routes.py (Flask demo)
+3. Run _routes.py_ (Flask demo)
 
 ---
 
