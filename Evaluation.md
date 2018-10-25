@@ -270,5 +270,5 @@ Cohen's kappa score is used in statistics to measure inter-rate agreements betwe
 **Precision**:<br>
 For these measurements we used the relevancy data of judge 2. 
 
-Precision: 11/39
-MAP-score:
+Precision: 11/39 <br>
+MAP-score: <br>
