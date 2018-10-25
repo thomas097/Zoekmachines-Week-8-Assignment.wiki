@@ -24,4 +24,4 @@ Each song hit (as in query hit) is represented by the name of the artist or band
 Additionally, a bar with query statistics is shown. By clicking this bar, a timeline will be displayed together with a word cloud which represents what the collections of songs has to say about the query. For more details I refer you to section [3. Query Results as Word Cloud](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Queries-as-WordClouds) and [4. Timeline](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline) which covers these in detail.<br>
 Also, as shown in figure 3, an additional section of the SERP is devoted to faceted search which can be used to narrow down the results. More on this in section [5. Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search).
 
-**Evaluation**: It works???????
+**Evaluation**: This current setup/layout seems to work quite well. The layout is intuitive to use (user friendly) and the result snippets seem to be very informative. Also, it is implemented efficiently, so the user does not have to wait very long for the results to appear.
