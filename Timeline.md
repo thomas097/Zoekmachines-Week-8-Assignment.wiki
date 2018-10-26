@@ -1,7 +1,18 @@
-**Introduction**:
-Within our database one of the features is the release dates of the songs. To display these dates for one search query we built a timeline. This timeline uses the counts of years release dates, from the results the query generates. From these counts a bar plot is made, which makes a nice visualization of the diversity of the years.
+## Introduction
+For most of the songs in our database we had data on their date of release. We decided to plot the distribution of these year-values in a bar plot for each query which is entered by the user. This results in a nice plot which could for example indicate in which year a given artist was most productive or in which years a certain words were used more often within lyrics or song titles. 
 
-**Examples**:
-![](https://imgur.com/0zC1MOB)
+## Timeline
+The generation of the timeline is a relatively trivial procedure which works as follows:
+1. Create a list of all song lyrics returned by the system.
+2. For each unique value for the years obtain their total count using a countdict.
+3. Display the resulting years and corresponding counts in a bar plot using matplotlib.
 
-**Evaluation**:
+To display our timeline (and Wordcloud), on the search engine result page, we choose to store the plots locally in the images folder. Initially we gave every timeline a default name so that a new plot would replace the older already existing ones. This, however, lead to a problem involving the cache memory of our browser where the browser would assume the newly generated image was the one it already had in memory and it would always display the one in cache. To fix this problem  we choose to add a random string of 5 upper or lowercase letters so that each image would have a unique name which prevents the browser from displaying old timelines.
+
+## Examples
+1. Timeline generated for the artist query "eminem":
+![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/timeline_eminem.png)
+1. Timeline generated for the artist query "the doors":
+![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/timeline_the_doors.png)
+
+## Evaluation
