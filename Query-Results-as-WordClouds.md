@@ -16,10 +16,17 @@ The value of k (the number of words that are displayed) is set to 40 by default.
 Additionally, word clouds seem to make more sense when the artist field was used. This is fairly trivial, because many artists have a unique style, while song lyrics snippets and song titles never do. For example, Beyonce has a clear style (related to pop music), while a lyric such as "see your halo" does not. 
 
 ## Examples
-"Beyonce" in the artist field:
-"Lose yourself" in the song title field:
-"love" in the lyrics field:
-"dog" in the lyrics field:
+1. A pretty emotional example of "Beyonce" in the artist field:<br>
+![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/beyonce_wordcloud.png)
+
+2. A general "Lose yourself" query in the song title field which shows quite well what the query means:<br>
+![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/lose_yourself_wordcloud.png)
+
+3. Another general term "love" used in the lyrics field which seem to indicate what the collection has to say about the query quite well:<br>
+![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/love_wordcloud.png)
+
+4. "dog" in the lyrics field. An example that makes less sense:<br>
+![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/dog_wordcloud.png)
 
 ## Evaluation
 As mentioned, the word clouds seem to be quite informative in many cases. However, there are cases in which the word cloud makes less sense. If the query is very underspecified (only containing very general terms), then the word cloud will contain words that bare no real relation to each other. In these cases it is very hard to interpret the word cloud (for example the "dog" lyric query in word cloud 4). 
