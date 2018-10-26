@@ -34,7 +34,7 @@ Since we have done some extra work, a small section is devoted to the process of
 
 ## Demo usage
 A demo version of the search engine is provided (_Demo version.zip_). To use it, the following steps have to be taken:
-1. Make sure the following dependencies have been installed for Python 3 (using pip3 install \<name\>):
+1. Install dependencies for Python 3 (using pip3 install \<name\>):
 * flask
 * wordcloud 
 * matplotlib
