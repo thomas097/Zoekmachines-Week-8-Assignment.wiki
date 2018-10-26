@@ -37,16 +37,15 @@ An additional section of the SERP is devoted to faceted search which can be used
 Having discussed the general UI of the Moogle engine, we devote the remainder of this section to the implementation of the basic search capabilities (i.e. the lyrics search field). When the user issues a search query, for example "Lose yourself mom's spaghetti", to the search engine it is passed on to to Elasticsearch's search function (from the Python Elasticsearch API). This function takes a query of the following form:
 ```
 {
-        "query": {
-             "bool": {
-                 "must": [{"match":{
-                          "lyrics": lyrics_query
-                         }
-                    }
-                ]
-            }
-        },
-        "size": N}
+    "query": {
+        "bool": {
+            "must": [
+                {"match":{"lyrics": lyrics_query}}
+            ]
+        }
+    },
+    "size": N
+}
 ```
 **Figure 5**: A simplified version of the query used to obtain results from Elasticsearch Python API. Note that the additional fields and aggregations (used for faceted search) are left out.
 
