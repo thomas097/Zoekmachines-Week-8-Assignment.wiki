@@ -1,6 +1,6 @@
 ## Introduction
 
-In this section we evaluate our search engine. This is done by some different measures, asked two judges to asses the results of our search engine based on 5 queries. These queries are based on lyrics and we hope to find the right artists with it.
+In this section we evaluate the effectiveness of our search engine. This is done by a variety of measures; Precision@10 and Mean average precision. This is done by two judges and their agreement is measured using Cohen's Kappa.
 
 ## Queries
 <pre>
