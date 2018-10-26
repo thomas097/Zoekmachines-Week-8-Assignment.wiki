@@ -1,5 +1,5 @@
 ## Introduction
-In this section we describe the UI and inner workings of the Moogle search engine. We restrict ourselves here to the basic Google-like search capabilities. More advanced features, such as **multi-field search**, 
+In this section we discuss two major parts of this project: 1) the user interface and 2) the underlying implementation of the Moogle search engine. We restrict ourselves here to the basic Google-like search capabilities. More advanced features, such as **multi-field search**, 
 **word clouds**, **timelines** and **faceted search**, will be discussed in following sections.
 
 ## Layout and search capabilities
@@ -25,16 +25,32 @@ Alternatively, if the suggested songs do not immediately satisfy the user's info
 **Figure 3**: The search engine result page (SERP). 
 
 On the SERP, ten song titles are displayed as a Google-like results list containing song title, artist/band names, genre, release year and a **song summary**. This song summary is created on-the-fly by the search engine and contains a twenty-word long subset of the lyrics with the largest number of query terms (extracted from the song title and lyric fields). The song title may be a link, linking to the Wikipedia page of the song (as is the case in the second result in figure 3).<br>
-Clicking on a result bar will expand the song document and show the lyrics in full (figure 4). By clicking on it again, it will be retracted. We have opted for this approach (as opposed to a redirect to a song page as we did with the suggestions) because this would allow the user to find results more quickly: the user can read the lyrics of some song result, inspect it and get it out of the way quickly if he or she deems it irrelevant.
+Clicking on a result bar (not to be confused with the possible song title link) will expand the song document and show the lyrics in full (figure 4). By clicking on this bar again, it will be retracted. We have opted for this approach, as opposed to a redirect to a song page as we did with the suggestions, because this would allow the user to find results more quickly: the user can read the lyrics of some song, inspect it and get it out of the way quickly if he or she deems it irrelevant.
 
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/example_expanding.png)<br>
 **Figure 4**: A small section of the search engine result page in which the song result bar is expanded to show the full song lyrics. 
 
-Additionally, a bar with query statistics is shown. By clicking this bar, a timeline will be displayed together with a word cloud which represents what the collections of songs has to say about the query. For more details I refer you to the sections on [word clouds](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Queries-as-WordClouds) and [timelines](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline) which covers these in detail.<br>
-Also, as shown in figure 3, an additional section of the SERP is devoted to faceted search which can be used to narrow down the results. More on this in the section on [faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search).
+Additionally, a bar with **query statistics** is shown on the top of the SERP. By clicking this bar, various statistics will be displayed, such as the number of hits for the query, a **timeline** and a **word cloud** for the query results. The timeline shows how many hits there are over time and the word cloud represents what the collection of songs has to say about the query. For more details I refer you to the sections on [word clouds](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Queries-as-WordClouds) and [timelines](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline) which covers these in detail.<br>
+An additional section of the SERP is devoted to faceted search which can be used to narrow down the results. More on this in the section on [faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search).
 
 ## Implementation details
-ADD STUFF HERE
+Having discussed the general UI of the Moogle engine, we devote the remainder of this section to the implementation of the basic search capabilities (i.e. the lyrics search field). When the user issues a search query, for example "Lose yourself mom's spaghetti", to the search engine it is passed on to to Elasticsearch's search function (from the Python Elasticsearch API). This function takes a query of the following form:
+```
+{
+        "query": {
+             "bool": {
+                 "must": [{"match":{
+                          "lyrics": lyrics_query
+                         }
+                    }
+                ]
+            }
+        },
+        "size": N}
+```
+**Figure 5**: A simplified version of the query used to obtain results from Elasticsearch Python API. Note that the additional fields and aggregations (used for faceted search) are left out.
+
+By default, the query in figure 5 has Boolean OR semantics, meaning that not all words have to occur in a song to match the query). In section 2 we describe a way of changing this behaviour.
 
 ## Evaluation
-This current setup/layout seems to work quite well. The layout is intuitive to use (user friendly) and the result snippets seem to be very informative. Also, it is implemented efficiently, so the user does not have to wait very long for the results to appear.
+The current setup of the UI and the basic search for lyrics seems to work quite well. The layout is intuitive to use (user friendly) and the result summaries seem to be informative. Also, it is implemented fairly efficiently, so the user does not have to wait very long for the results to appear.
