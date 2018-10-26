@@ -46,7 +46,7 @@ In this section we evaluate our search engine. This is done by some different me
 
 </pre>
 
-**Results**:
+## Results
 Judge 1:<br>
 <table class="tg">
   <tr>
