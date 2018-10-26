@@ -18,12 +18,14 @@ This wiki contains all information on the Moogle search engine created as part o
 ---
 
 ## Demo Usage
-1. Make sure the following dependencies have been installed (using pip3 install \<name\>):
+1. Make sure the following dependencies have been installed for Python 3 (using pip3 install \<name\>):
 * flask
 * wordcloud 
 * matplotlib
 * elasticsearch
-2. Run _metrolyrics_to_index.py_ in the _indexing_ folder (this ensures that the data set is correctly loaded as an index into elastic search).
+2. Download the indexing.zip from the following Google Drive [link](https://drive.google.com/open?id=1d7WqPZBAyFQSIvCNhTL2I-e4yTCTFeKT)
+3. Unzip this file (It should contain the lyrics_aug.csv and _metrolyrics_to_index.py_).
+3. Run _metrolyrics_to_index.py_ to ensure that there is an index to search through (namely the songs index).
 3. Run _routes.py_ (Flask demo)
 
 ---
