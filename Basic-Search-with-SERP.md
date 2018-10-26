@@ -3,7 +3,7 @@ In this section we describe the basic layout, workings and result page of the Mo
 
 **Layout and search capabilities**:<br>
 Our search engine consists of three main parts: the homepage, the SERP and the song pages. Lets start with the home page.<br>
-On the homepage, three search fields can be used to start the search interaction (figure 1): a field for searching in song lyrics (middle field) and two additional fields (top and bottom) for searching for artist and song title, respectively. More on how these two additional fields can be used and how they are implemented in section 2 on [Advanced Search with Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields). These fields can be used all at once or separately (that is, not all fields have to be filled to start the search). Filling in two fields is also allowed.
+On the homepage, three search fields can be used to start the search interaction (figure 1): a field for searching in song lyrics (middle field) and two additional fields (top and bottom) for searching for artist and song title, respectively. These fields can be used all at once or separately, that is, not all fields have to be filled to start the search (filling in two fields is allowed). More on how these two additional fields can be used and how they are implemented in section 2 on [Advanced Search with Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields).
 
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/homepage_suggestions.png)<br>
 **Figure 1**: The homepage consisting of three search fields.<br>
