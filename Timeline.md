@@ -7,7 +7,7 @@ The generation of the timeline is a relatively trivial procedure which works as 
 2. For each unique value for the years obtain their total count using a countdict.
 3. Display the resulting years and corresponding counts in a bar plot using matplotlib.
 
-To display our timeline (and Wordcloud), on the search engine result page, we choose to store the plots locally in the images folder. Initially we gave every timeline a default name so that a new plot would replace the older already existing ones. This, however, lead to a problem involving the cache memory of our browser where the browser would assume the newly generated image was the one it already had in memory and it would always display the one in cache. To fix this problem  we choose to add a random string of 5 upper or lowercase letters so that each image would have a unique name which prevents the browser from displaying old timelines.
+To display our timeline (and Wordcloud), on the search engine result page, we choose to store the plots locally in the images folder. Initially we gave every timeline a default name so that a new plot would replace the older already existing ones. This, however, lead to a problem involving the cache memory of our browser where the browser would assume that the newly generated image was the one it already had in memory and it would always display this old timeline. To fix this problem  we choose to add a random string of 5 upper or lowercase letters so that each image would have a unique name which prevents the browser from displaying older timelines with a very high probability.
 
 ## Examples
 1. Timeline generated for the artist query "eminem":
