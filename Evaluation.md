@@ -1,6 +1,6 @@
 ## Introduction
 
-In this section we evaluate the effectiveness of our search engine. This is done by a variety of measures; Precision@10 and Mean average precision. This is done by two judges and their agreement is measured using Cohen's Kappa.
+In this section we evaluate the effectiveness of our search engine. This is done by a variety of measures; Precision@10 and mean average precision (MAP). This evaluation is done by two judges and their agreement in terms of their relevance judgments is measured using Cohen's Kappa.
 
 ## Queries
 <pre>
