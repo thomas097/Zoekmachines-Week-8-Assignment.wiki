@@ -8,7 +8,7 @@ Nathan de Bruijn (11030399), <br>
 Thomas Bellucci (11257245), <br>
 Tim Frohlich (11233982)<br>
 
-**Slides**: [link](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/Zoekmachines_Presentatie.pdf)
+**Presentation**: [link](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/Zoekmachines_Presentatie.pdf)
 
 ---
 
