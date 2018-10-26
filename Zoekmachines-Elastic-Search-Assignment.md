@@ -17,7 +17,7 @@ This wiki contains all information on the Moogle search engine created as part o
 
 ---
 
-## How to use Moogle
+## How to use the Moogle search engine demo
 1. Make sure the following dependencies have been installed for Python 3 (using pip3 install \<name\>):
 * flask
 * wordcloud 
@@ -33,7 +33,8 @@ This wiki contains all information on the Moogle search engine created as part o
 ---
 
 ## Table of Contents  
-An in-depth explanation of each part of the search engine can be found in the following sections. In it, we discuss how to use the search engine, how it is implemented and how our choices aid the user in finding the songs they are looking for:<br>
+An in-depth explanation of each part of the search engine can be found in the following sections. We discuss how to use the search engine, how it is implemented in Elastic Search and how our design choices aid the user in finding the songs they are looking for:<br>
+
 [1. Google-like Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP)  
 [2. Advanced Search with Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields)  
 [3. Query Results as Word Cloud](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Queries-as-WordClouds)  
