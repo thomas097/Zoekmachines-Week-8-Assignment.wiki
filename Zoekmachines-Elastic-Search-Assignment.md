@@ -2,7 +2,7 @@
 
 ---
 
-**Group Members and student IDs**:<br>
+**Group members and student IDs**:<br>
 David Wessels (11323272), <br>
 Nathan de Bruijn (11030399), <br>
 Thomas Bellucci (11257245), <br>
