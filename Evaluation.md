@@ -274,4 +274,4 @@ Precision: 11/39 <br>
 MAP-score: 0.658<br>
 
 **Conclusion**:
-These results are not the greatest, this is due the short queries in comparison of the large lyrics we search in. It happens very vast some words from the query occur in lyrics without being very descriptive for the song. However with the facets, the returned docs can be minimized, which most of the times end up in finding the desired results.
+These results are not the greatest, this is due the short queries in comparison of the large lyrics we search in. It happens very often that some words from the query occur in lyrics without being very descriptive for the song. However with the facets, the returned docs can be minimized, which most of the times end up in finding the desired results. 
