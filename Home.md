@@ -27,7 +27,7 @@ An in-depth explanation of each part of Moogle can be found in the following sec
 [5. Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search)  
 [6. Evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)  
 
-Since we have done some extra work, a small section is devoted to the process of linking Wikipedia pages with the Metrolyrics data set. The process of indexing is also briefly discussed:  
+Since we have done some extra work, a small section is devoted to the process of linking Wikipedia pages with the Metrolyrics data set. Some notes on indexing are also briefly discussed:  
 [7. Linking Wikipedia with Metrolyrics and Indexing](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Wikipedia-Linking-and-Indexing)
 
 ---
