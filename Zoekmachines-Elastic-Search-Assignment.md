@@ -27,7 +27,7 @@ This wiki contains all information on the Moogle search engine created as part o
 2. Download the indexing.zip from the following Google Drive [link](https://drive.google.com/open?id=1d7WqPZBAyFQSIvCNhTL2I-e4yTCTFeKT). The data set was too large (99 MBs) to fit on github as a single file.
 3. Unzip indexing.zip. The folder should contain the _lyrics_aug.csv_ (data) and _metrolyrics_to_index.py_ (indexing script).
 4. Run _metrolyrics_to_index.py_ to build the index 'songs'.
-5. Run the Flask demo by running _routes.py_ (in the demo folder???????????).
+5. Run the Flask demo by running _routes.py_.
 
 ---
 
