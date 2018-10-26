@@ -1,7 +1,25 @@
 ## Introduction
 
-Moogle calculates for each query a set of query-dependent statistics, such as the number of results that have been returned, a timeline and a word cloud. In this section, we discuss our word cloud implementation in which words are shown to the user that are meaningful in describing the results found by the search engine.
+As mentioned in the first section on the UI, Moogle calculates for each query a set of query-dependent statistics (under the **Query statistics** bar), such as the number of results that have been returned, a timeline and a word cloud. In this section, we discuss our **word cloud** implementation in which words are shown to the user that are meaningful in describing the results found by the search engine.
+
+## Word Clouds
+A word cloud is created using the follow procedure:
+1. Create a list of all song lyrics returned by the system (capped at 10.000 songs for efficiency reasons).
+2. Normalize the songs lyrics (mainly punctuation removal).
+3. Create a **set of terms** (the set of all unique words).
+4. For each term in this set of terms, determine in how many documents it occurs in the collection of songs (i.e. document frequency) and calculate its inverse document frequency (idf).
+5. Take top k terms with respect to the idf values calculated for the terms.
+6. Create a word cloud using the Python library ```wordcloud```. Words with higher idf are considered more important and are displayed larger in the word cloud.
+
+The value of k (the number of words that are displayed) is set to 40 by default. This works well with queries for which many results are returned: the user can then use some of these words to refine their query. However, it works less well when only few documents are shown in the result list: In this case, there are not enough informative words and fairly common words, such as 'walk' or 'see' start to creep in.<br>
+
+Additionally, word clouds seem to make more sense when the artist field was used. This is fairly trivial, because many artists have a unique style, while song lyrics snippets and song titles never do. For example, Beyonce has a clear style (related to pop music), while a lyric such as "see your halo" does not. 
 
 ## Examples
+"Beyonce" in the artist field:
+"Lose yourself" in the song title field:
+"love" in the lyrics field:
+"dog" in the lyrics field:
 
 ## Evaluation
+As mentioned, the word clouds seem to be quite informative in many cases. However, there are cases in which the word cloud makes less sense. If the query is very underspecified (only containing very general terms), then the word cloud will contain words that bare no real relation to each other. In these cases it is very hard to interpret the word cloud (for example the "dog" lyric query in word cloud 4). 
