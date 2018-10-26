@@ -16,10 +16,13 @@ Suggestions for documents are shown to the user while typing the query (they wil
 Alternatively, if the desired song is not immediately shown by the suggestions, it is possible to submit the query (or queries) by pressing the submit button (magnifying glass symbol) This will lead to the search engine result page (figure 3). 
 
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/serp.png)<br>
-**Figure 3**: The search engine result page. Note that the second result has been expanded to show how the document is displayed on the page.
+**Figure 3**: The search engine result page. 
 
 On the SERP, ten song titles are displayed as a Google-like results list. Their ranking is determined by various collection statistics within the index created by elastic search. Exact details on our influences on ranking are given in section 2 as well.<br>
-Clicking on the song title will expand the song document and show the full lyrics of the songs (instead of just the snippet). By clicking on it again, it will be retracted. We have opted for this approach (as opposed to a redirect to a song-document page as we did with the suggestions) because this would allow the user to find results more quickly: the user can read the lyrics of some song, inspect it and get it out of the way quickly if he/she deems it irrelevant.
+Clicking on the song title will expand the song document and show the full lyrics of the songs (instead of just the snippet) (figure 4). By clicking on it again, it will be retracted. We have opted for this approach (as opposed to a redirect to a song-document page as we did with the suggestions) because this would allow the user to find results more quickly: the user can read the lyrics of some song, inspect it and get it out of the way quickly if he/she deems it irrelevant.
+
+![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/example_expanding.png)<br>
+**Figure 4**: A small section of the search engine result page in which the first item is expanded to show the full song lyrics. 
 
 Each song hit (as in query hit) is represented by the name of the artist or band, the song title, its year of release, its genre (e.g. 'pop' or 'rock') and a small snippet. This snippet is created on-the-fly by the search engine and contains a subset of the lyrics with the largest number of query terms.<br> 
 Additionally, a bar with query statistics is shown. By clicking this bar, a timeline will be displayed together with a word cloud which represents what the collections of songs has to say about the query. For more details I refer you to section [3. Query Results as Word Cloud](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Queries-as-WordClouds) and [4. Timeline](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline) which covers these in detail.<br>
