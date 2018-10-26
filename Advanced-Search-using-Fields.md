@@ -1,7 +1,7 @@
-**Introduction**:
+## Introduction
 In this section we will discuss the advanced search capabilities of the search engine, that is, searching in one or more fields. 
 
-**Searching in multiple fields**:
+## Searching in multiple fields
 In our search engine it is possible to search in multiple fields at once or in one fields alone (figure 6) as discussed in section 1 on [basic search and the UI](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP). Initially, on the homepage three fields are provided:
 1. The artist field
 2. The lyrics field (basic search)
@@ -41,4 +41,5 @@ In short, we use the following operator scheme to obtain the best results:
 Also, note that we use again use the "must" key to indicate that a document has to satisfy all queries specified by the user. The reason for this design choice is that users who search for music by means of the advanced options (using artist or song title) often know exactly what song they are looking for. Therefore, the additional information provided by the user in the advanced search setting can be seen as some sort of necessary condition for a match.
 
 
-**Evaluation**: This implementation, using the various operators for different fields and the "must" restriction seems to work quite well in many cases (see examples above). Setting the AND operator for the artist field increases precision a lot (asing the OR-operator on this field results in terrible search results).   
+## Evaluation 
+This implementation, using the various operators for different fields and the "must" restriction seems to work quite well in many cases (see examples above). Setting the AND operator for the artist field increases precision a lot (asing the OR-operator on this field results in terrible search results).   
