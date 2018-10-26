@@ -39,7 +39,7 @@ A demo version of the search engine is provided. It can be used as follows:
 * numpy
 2. Make sure the latest version of Elasticsearch (6.4.2) has been downloaded and extracted somewhere on your machine.
 3. Start up Elasticsearch by opening a terminal, cd-ing into _elasticsearch-6.4.2/_ folder and running _./bin/elasticsearch_.
-4. Download the indexing.zip from the following Google Drive [link](https://drive.google.com/open?id=1d7WqPZBAyFQSIvCNhTL2I-e4yTCTFeKT) and extract it (should contain _lyrics_aug.csv_ and _metrolyrics_to_index.py_). The file size was too large (99 MB) to fit on Github as a single file and is therefore hosted in Google Drive. 
+4. Download the indexing.zip from the following Google Drive [link](https://drive.google.com/open?id=1d7WqPZBAyFQSIvCNhTL2I-e4yTCTFeKT) and extract it (It should contain _lyrics_aug.csv_ and _metrolyrics_to_index.py_). The file size was too large (99 MB) to fit on Github as a single file and is therefore hosted in Google Drive. 
 6. Run _metrolyrics_to_index.py_ to build the index 'songs'.<br>
 7. Now download the Flask demo _Demo version.zip_ locally as well and extract it. 
 8. Run the Flask demo by running _routes.py_ in a separate terminal (which can be found in the _Demo version.zip_).
