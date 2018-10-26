@@ -47,7 +47,7 @@ Having discussed the general UI of the Moogle engine, we devote the remainder of
     "size": N
 }
 ```
-**Figure 5**: A simplified version of the query used to obtain results from Elasticsearch Python API. Note that the additional fields and aggregations (used for faceted search) are left out.
+**Figure 5**: A simplified version of the query used to obtain results from Elasticsearch Python API. Note that the additional fields and aggregations (used for faceted search) are left out. In the current implementation, N is set to 10.
 
 By default, the query in figure 5 has Boolean OR semantics, meaning that not all words have to occur in a song to match the query). In section 2 we describe a way of changing this behaviour.
 
