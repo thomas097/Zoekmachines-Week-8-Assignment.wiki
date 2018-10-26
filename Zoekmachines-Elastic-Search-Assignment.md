@@ -27,7 +27,8 @@ This wiki contains all information on the Moogle search engine created as part o
 2. Download the indexing.zip from the following Google Drive [link](https://drive.google.com/open?id=1d7WqPZBAyFQSIvCNhTL2I-e4yTCTFeKT). The data set was too large (99 MBs) to fit on github as a single file.
 3. Unzip indexing.zip. The folder should contain the _lyrics_aug.csv_ (data) and _metrolyrics_to_index.py_ (indexing script).
 4. Run _metrolyrics_to_index.py_ to build the index 'songs'.
-5. Run the Flask demo by running _routes.py_.
+5. Now download this Github repository locally as well. 
+6. Run the Flask demo by running _routes.py_ (which can be found in the _Demo version.zip_).
 
 ---
 
@@ -40,6 +41,5 @@ An in-depth explanation of each part of the search engine can be found in the fo
 [5. Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search)  
 [6. Evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)  
 
-## References
-All material is owned by Metrolyrics. The data is used for educational purposes only.
-The unaltered data set (that is, without Wikipedia URLs) can be found on [Kaggle](https://www.kaggle.com/gyani95/380000-lyrics-from-metrolyrics).
+## License
+The '380,000+ lyrics from MetroLyrics' data set has been published under the **CC BY-SA 4.0** license on [Kaggle](https://www.kaggle.com/gyani95/380000-lyrics-from-metrolyrics). This data has been adapted to include Wikipedia URLs and is shared on this page (all in line with the CC 4.0 license). Hence, this data set is redistributed under the same license. The data is used for educational purposes only.
