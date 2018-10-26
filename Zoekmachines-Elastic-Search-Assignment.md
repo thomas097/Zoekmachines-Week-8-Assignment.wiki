@@ -41,5 +41,7 @@ An in-depth explanation of each part of the search engine can be found in the fo
 [5. Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search)  
 [6. Evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)  
 
+---
+
 ## License
 The '380,000+ lyrics from MetroLyrics' data set has been published under the **CC BY-SA 4.0** license on [Kaggle](https://www.kaggle.com/gyani95/380000-lyrics-from-metrolyrics). This data has been adapted to include Wikipedia URLs and is shared on this page (all in line with the CC 4.0 license). Hence, this data set is redistributed under the same license. The data is used for educational purposes only.
