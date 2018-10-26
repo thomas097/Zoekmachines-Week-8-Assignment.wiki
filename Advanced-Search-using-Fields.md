@@ -12,14 +12,22 @@ In our search engine it is possible to search in multiple fields at once or in o
 
 To enable the user to search in multiple fields it is necessary to augment the query as given in section 1: Elasticsearch should now aim to match songs with multiple fields. This has been implemented as a query with the following format (in pseudo code):
 ```
-must_list = []
-for field, query, op in fields:
-    if query != "":
-        must_list += [{"match": {field: {"query": query, "operator": op}}}]
+list = []
+for field, query, operator in fields:
+    if the query is not empty:
+        list += [{"match":{
+                       field: {
+                           "query": query, 
+                           "operator": operator
+                            }
+                       }
+                 }]
+```
+```
 {
     "query": {
         "bool": {
-            "must": must_list
+            "must": list
          }
     },
     "size": N
