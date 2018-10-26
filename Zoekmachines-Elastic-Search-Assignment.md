@@ -23,8 +23,8 @@ This wiki contains all information on the Moogle search engine created as part o
 * wordcloud 
 * matplotlib
 * elasticsearch
-2. Download the indexing.zip from the following Google Drive [link](https://drive.google.com/open?id=1d7WqPZBAyFQSIvCNhTL2I-e4yTCTFeKT)
-3. Unzip this file (It should contain the lyrics_aug.csv and _metrolyrics_to_index.py_).
+2. Download the indexing.zip from the following Google Drive [link](https://drive.google.com/open?id=1d7WqPZBAyFQSIvCNhTL2I-e4yTCTFeKT).
+3. Unzip indexing.zip. It should contain the _lyrics_aug.csv_ and _metrolyrics_to_index.py_ (which is used to index the csv). _lyrics_aug.csv_ contains the augmented Metrolyrics data set and _metrolyrics_to_index.py_ is used to create an index from this data set.
 3. Run _metrolyrics_to_index.py_ to ensure that there is an index to search through (namely the songs index).
 3. Run _routes.py_ (Flask demo)
 
@@ -38,3 +38,7 @@ An in-depth explanation of each part of the search engine (that is each question
 [4. Timeline](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline)  
 [5. Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search)  
 [6. Evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)  
+
+## References
+All material is owned by Metrolyrics. The data is used for educational purposes only.
+The unaltered data set (that is, without Wikipedia URLs) can be found on [Kaggle](https://www.kaggle.com/gyani95/380000-lyrics-from-metrolyrics).
