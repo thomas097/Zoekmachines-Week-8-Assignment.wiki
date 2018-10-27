@@ -18,7 +18,7 @@ Tim Frohlich (11233982)<br>
 
 ## TL;DR
 This wiki contains all information on the **Moogle search engine** created as part of the final project for the course _Zoekmachines_ of the university of Amsterdam (UvA). In this project we use the Python API for **Elasticsearch** to build a search engine for the **380,000+ lyrics from MetroLyrics** data set from Kaggle. This data set contains information about more than 380.000 songs together with attributes such as title, artist / band name, genre, year of release and song lyrics.<br>
-The search engine implements various features such as **advanced multi-field search**, a **timeline**, **word clouds** and **faceted search**. Additionally, songs have been augmented with **Wikipedia URLs** to enable the user to find more information about the songs found by the search engine.
+The search engine implements various features such as advanced **multi-field search**, a **timeline**, **word clouds** and **faceted search**. Additionally, songs have been augmented with **Wikipedia URLs** to enable the user to find more information about the songs found by the search engine.
 
 ---
 
