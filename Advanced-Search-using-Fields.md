@@ -2,7 +2,7 @@
 In this section we will discuss the advanced search capabilities of the search engine, that is, searching in more than one field. 
 
 ## Searching in multiple fields
-In our search engine it is possible to search in multiple fields at once or in one fields alone (figure 6) as discussed in section 1 on [basic search and the UI](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP). Initially, on the homepage three fields are provided:
+It is possible to search in multiple fields at once or in one field alone (figure 6) as discussed in section 1 on [basic search and UI](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP). Three fields are provided:
 1. The artist field
 2. The lyrics field (basic search)
 3. The song title field
