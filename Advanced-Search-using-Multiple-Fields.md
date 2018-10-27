@@ -37,7 +37,7 @@ Now, this list on field-query pairs can be placed into the simple search query f
 ```
 **Figure 7**: Adapted query for multi-field matching of songs. Note that again, aggregations (used for faceted search) is left out.
 
-Note the additional "operator" key. In our advanced search implementation we have experimented with various operator schemes and found a **conjunctive query** to work well for the artist field:<br>
+Note the additional "operator" key. For the advanced search implementation we have experimented with various operator schemes and found a **conjunctive query** to work well for the artist field:<br>
 When a user enters an artist or band name (say "Panic at the Disco"), he or she is probably only interested in that band or artist (and not bands or artists what have a similar name, such as "The Disco"). We therefore want to ensure that other bands are not included at all. Normally, one would use a **phrase query** for this task, but we found that phrase queries were too restrictive: there are examples of artist names in which their first and last name are swapped in the data set (phrase queries would fail in these cases).<br>
 
 **Disjunctive queries** work well for the lyrics and song title fields, because a user may often be unsure of what exactly was said in the song they desire to find:<br>
