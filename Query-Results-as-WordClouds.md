@@ -15,7 +15,7 @@ The value of k, the number of words that are displayed in the word cloud, is set
 Additionally, word clouds seem to make most sense when the artist field is used: many artists have a unique style, while song lyrics snippets and song titles never really do. For example, Beyonce has a clear style (related to pop music), while a lyric such as "see your halo" does not. 
 
 ## Examples
-1. A pretty emotional example of "Beyonce" in the artist field:<br>
+1. An example of issuing "Beyonce" in the artist field:<br>
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/beyonce_wordcloud.png)
 
 2. A general "Lose yourself" query in the song title field which shows quite well what the query means:<br>
