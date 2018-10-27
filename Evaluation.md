@@ -271,7 +271,7 @@ Cohen's kappa score is used in statistics to measure inter-rate agreements betwe
 While our kappa score is 1, and the judges judged every thing in the same way, we only have to calculate the precision measures ones. 
 
 Precision: 14/50 <br>
-Precision@10 averaged over five information needs: 0.75<br>
+Precision@10 averaged over five information needs: 0.28<br>
  
 ## Conclusion
 These results are not the greatest, this is due the short queries in comparison of the large lyrics we search in. It happens very often that some words from the query occur in lyrics without being very descriptive for the song. However with the facets, the returned docs can be minimized, which most of the times end up in finding the desired results. 
