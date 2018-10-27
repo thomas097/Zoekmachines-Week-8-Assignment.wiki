@@ -153,7 +153,7 @@ Judge 2:
     <td class="tg-s268">1</td>
     <td class="tg-s268">N</td>
     <td class="tg-s268">R</td>
-    <td class="tg-s268">N</td>
+    <td class="tg-s268">R</td>
     <td class="tg-s268">R</td>
     <td class="tg-0lax">N</td>
   </tr>
