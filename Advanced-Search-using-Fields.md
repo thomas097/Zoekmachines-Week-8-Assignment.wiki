@@ -60,4 +60,6 @@ Result of searching "zij gelooft in mij" in the song title field:
 Note that "Andras Hazes" is in fact "Andre Hazes" (A mistake in the data set).
 
 ## Evaluation 
-The implementation of advanced search, using the various operators for different fields and the "must" restriction, seems to work quite well in many cases (see examples above). Setting the AND operator for the artist field increases precision a lot (using the OR-operator on this field results in terrible search results).   
+The implementation of advanced search, using the various operators for different fields and the "must" restriction, seems to work quite well in many cases (see examples above). Setting the AND operator for the artist field increases precision a lot (using the OR-operator on this field results in terrible search results).
+
+Next section: [Query Results as WordClouds](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Query-Results-as-WordClouds)   
