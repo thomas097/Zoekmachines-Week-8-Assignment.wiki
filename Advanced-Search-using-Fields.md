@@ -64,4 +64,4 @@ The implementation of advanced search, using the various operators for different
 
 ---
 
-Next section: [Query Results as WordClouds](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Query-Results-as-WordClouds)   
+**Next section**: [Query Results as WordClouds](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Query-Results-as-WordClouds)   
