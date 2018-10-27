@@ -11,7 +11,7 @@ For example, "My name is" by Eminem is represented as "my-name-is" in the Metrol
 
 If we would now do naive string matching of the titles, then we would be able to annotate approximately 32\% of songs in the Metrolyrics data set with Wikipedia URLs. At first glance this sounds great, but there is a major precision problem: many URL annotations link to a song by a different artist with the same song title (song titles are often very cliche).
 
-Having solved the normalization problem by mapping both title formats to equivalent strings hence introduced the additional problem of **ambiguity** (the exact reason why Wikipedia had the "(single)" in the title). To solve this we make use of the small summaries that we have collected for each song: instead of just a string match for the title, there are a few more criteria that should be satisfied before a match occurs, namely:
+Having solved the normalization problem by mapping both title formats to equivalent strings hence introduced the additional problem of **ambiguity** (the exact reason why Wikipedia had the "(single)" in the title). To solve this we make use of the small summaries that we have collected for each song: instead of just a string match for the title, there is an additional test that should be satisfied before a match occurs, namely:
 
 1. A title match between the normalized strings from both the Metrolyrics data set and Wikipedia.
 2. The artist that performed the song (artist attribute from the Metrolyrics data set) should occur in the Wikipedia page summary (that is, in the first 200 characters). This second assumption can be made, because it is fairly standard to present the artist / band in the first few lines of the page.
