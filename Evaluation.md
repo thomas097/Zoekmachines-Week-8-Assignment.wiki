@@ -265,12 +265,12 @@ P(rel) = (14 + 14)/100 = 28/100 = 0.28<br>
 P(non) = (36 + 36)/100 = 72/100 = 0.72<br>
 P_E = P(rel)^2 + P(non)^2 = 0.28^2 + 0.72^2 = 0.5968
 
-Cohen's kappa score is used in statistics to measure inter-rate agreements between judges. We used two judges to evaluate our search engine, by judging the top ten results being relevant or non relevant. This can be seen in the results. These results are used to calculate the kappa score, which became 1. This number is very high, and tells us that the two judges agreed every time. There can be concluded that the results are pretty common and are not biased. A reason for the very high kappa score is that the information need of the search engine is very straight forward. For example it's hard to debate over an artist belonging to a song, if he just made it. 
+Cohen's kappa score is used in statistics to measure inter-rate agreements between judges. We used two judges to evaluate our search engine, by judging the top ten results being relevant or non relevant. This can be seen in the results. These results are used to calculate the kappa score, which became 1. This number is very high, and tells us that the two judges agreed every time. There can be concluded that the results are pretty common and are not biased. A reason for the very high kappa score is that the information need of the users is likely to be very straight forward. For example, it is hard to debate over an artist belonging to a song, because it is a fact that he/she made it. 
 
 ## Precision
 While our kappa score is 1, and the judges judged every thing in the same way, we only have to calculate the precision measures ones. 
 
-The precision@10 averaged over five information needs comes down to 0.28<br>
+The precision@10 averaged over five information needs comes down to 0.28. This seems quite low, but is expected. As mentioned in the section on 1 on [basic search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP), users are often not recall-oriented. Users and their information needs are generally satisfied by a single song or a small collection of songs often less than 10 documents in size. Therefore, performing a precision@10 evaluation (There are simply not enough songs that are relevant).
  
 ## Conclusion
 These results are not the greatest, this is due the short queries in comparison of the large lyrics we search in. It happens very often that some words from the query occur in lyrics without being very descriptive for the song. However with the facets, the returned docs can be minimized, which most of the times end up in finding the desired results. 
