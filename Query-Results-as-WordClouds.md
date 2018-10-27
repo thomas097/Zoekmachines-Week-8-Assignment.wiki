@@ -28,5 +28,7 @@ Additionally, word clouds seem to make more sense when the artist field is used:
 4. "dog" in the lyrics field. An example that makes less sense:<br>
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/dog_wordcloud.png)
 
+Note that sometimes, uninformative words are shown in the word clouds. This is causes by either having a small result set of songs (sometimes even a single song).
+
 ## Evaluation
 As mentioned, the word clouds seem to be quite informative in many cases. However, there are cases in which the word cloud makes less sense. If the query is very underspecified (only containing very general or ambiguous terms), then the word cloud will contain words that bare no real relation to each other. In these cases it is very hard to interpret the word cloud (for example the "dog" lyric query in word cloud 4 denoting either the animal or unpleasant person). 
