@@ -271,6 +271,8 @@ Cohen's kappa score is used in statistics to measure inter-rate agreements betwe
 While our kappa score is 1, and the judges judged every thing in the same way, we only have to calculate the precision measures ones. 
 
 The precision@10 averaged over five information needs comes down to 0.28. This seems quite low, but is expected. As mentioned in the section on 1 on [basic search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP), users are often not recall-oriented. Users and their information needs are generally satisfied by a single song or a small collection of songs often less than 10 documents in size. Therefore, precision@10 may not be a correct measure for this collection, there are simply not enough songs that are relevant.
+
+## Ranking Optimization
  
 ## Conclusion
 These results are not the greatest in terms of the absolute effectiveness of the system. This is partly due the short queries in comparison of the large lyrics we search in. It happens frequently that some words from the query occur in lyrics without being very descriptive for the song. However, with faceted search capabilities, the amount of returned  false positives can be minimized, which most of the time helps the system in finding the desired results. 
