@@ -184,7 +184,7 @@ Judge 2:
   <tr>
     <td class="tg-0lax">5</td>
     <td class="tg-0lax">R</td>
-    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">R</td>
     <td class="tg-0lax">N</td>
     <td class="tg-0lax">N</td>
     <td class="tg-0lax">R</td>
@@ -200,7 +200,7 @@ Judge 2:
   <tr>
     <td class="tg-0lax">7</td>
     <td class="tg-0lax">N</td>
-    <td class="tg-0lax">N</td>
+    <td class="tg-0lax">R</td>
     <td class="tg-0lax">N</td>
     <td class="tg-0lax">N</td>
     <td class="tg-0lax">N</td>
