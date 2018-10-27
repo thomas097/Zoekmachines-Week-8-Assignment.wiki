@@ -7,7 +7,7 @@ A word cloud is created using the follow procedure:
 1. Create a list of all song lyrics returned by the system (capped at 10.000 songs for efficiency reasons).
 2. Normalize the songs lyrics (mainly punctuation removal).
 3. Create a **set of terms** (the set of all unique words).
-4. For each term in this set of terms, determine in how many documents it occurs in the collection of songs (i.e. document frequency) and calculate its inverse document frequency (idf).
+4. For each term in this set of terms, determine in how many songs it occurs in the collection of songs (i.e. document frequency) and calculate from this and the total number of documents in the collection its inverse document frequency (idf).
 5. Take top k terms with respect to the idf values calculated for the terms.
 6. Create a word cloud using the Python library ```wordcloud```. Words with higher idf are considered more important and are displayed larger in the word cloud.
 
