@@ -3,7 +3,7 @@
 As mentioned in the first section on the UI, Moogle calculates for each query a set of query-dependent statistics (under the **Query statistics** bar), such as the number of results that have been returned, a timeline and a word cloud. In this section, we discuss our **word cloud** implementation in which words are shown to the user that are meaningful in describing the results found by the search engine.
 
 ## Word Clouds
-A word cloud is created using the follow procedure:
+A single word cloud is created for a list of retrieved songs using the follow procedure:
 1. Create a list of all song lyrics returned by the system (capped at 10.000 songs for efficiency reasons).
 2. Normalize the songs lyrics (mainly punctuation removal).
 3. Create a **set of terms** (the set of all unique words).
