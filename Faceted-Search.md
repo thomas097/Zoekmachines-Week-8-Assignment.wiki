@@ -5,9 +5,9 @@ In this section we discuss **faceted search**, how to use faceted browsing in co
 Underspecified or ambiguous queries (queries containing only very general terms) often result in a very large number of hits of which only ten are shown on the SERP. To narrow down this list it is possible to browse through the results using faceted browsing (figure 8).
 
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/serp.png)
-**Figure 8**: The SERP as a result of issuing "Eminem" (artist field) and "Lose yourself" (song title field) to Moogle. A facet-box is shown on the left-hand side of the page containing the facets artist, year and genre, respectively. 
+**Figure 8**: The SERP as a result of issuing "Eminem" (artist field) and "Lose yourself" (song title field) to Moogle. A facet-box is shown on the left-hand side of the page containing the facets ARTIST, YEAR and GENRE, respectively. 
 
-Each facet (artist, year or genre) in the facet-box has a number of facet values and size indicators, denoting how many documents are left if the value is slected. For each facet at most eight values are shown to the user, namely the eight values that contain the largest number of documents. Note the artist facet that has automatically been filled in, even though a user has not have selected any artist facet value yet. The system may automatically fill in a facet if there is only one possible value (as shown in figure 9 for the artist and genre facets).
+Each facet (ARTIST, YEAR or GENRE) in the facet-box has a number of facet values and size indicators, denoting how many documents are left if the value is selected. For each facet at most eight values are shown to the user, namely the eight values that contain the largest number of documents. Note the ARTIST facet that has automatically been filled in, even though a user has not have selected any ARTIST facet value yet. The system may automatically fill in a facet if there is only one possible value (as shown in figure 9 for the ARTIST and GENRE facets).
 
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/facet_start.png)
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/facet_result.png)<br>
@@ -18,7 +18,7 @@ If the user selects a facet value and submits using the _Filter_ button, then th
 Note that the facets are strictly filter-based narrowing: documents are discarded from the results lists if they do not satisfy the facet constraint. As a result, the user can only select one facet value before submitting. This is to ensure that users are not left with an empty results list as a result of having selected multiple disjoint facets (facets that have an empty intersection). To narrow down using multiple filters, it is necessary to select a facet values sequentially (one at a time) and resubmit in between filters.
 
 ## Implementation
-The faceted search is implemented using Elasticsearch's Aggregations (successor to the Facets API). For each query we request additional information about so called 'buckets'. This information includes for each of our facets (artist, year and genre) how many documents are in a facet when selecting a particular value. To this end, the advanced search query had to be extended again (to its final form):
+The faceted search is implemented using Elasticsearch's Aggregations (successor to the Facets API). For each query we request additional information about so called 'buckets'. This information includes for each of our facets how many documents are in a facet when selecting a particular value. To this end, the advanced search query had to be extended again (to its final form):
 ```
 {
     "query": {
