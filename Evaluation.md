@@ -272,7 +272,6 @@ While our kappa score is 1, and the judges judged every thing in the same way, w
 
 Precision: 14/50 <br>
 Precision@10 averaged over five information needs: 0.658<br>
-### Also, I don't think that 11/39 is the micro-precision over queries (number of tp is 11 and the tp+fp is 50 (over all queries))
  
 ## Conclusion
 These results are not the greatest, this is due the short queries in comparison of the large lyrics we search in. It happens very often that some words from the query occur in lyrics without being very descriptive for the song. However with the facets, the returned docs can be minimized, which most of the times end up in finding the desired results. 
