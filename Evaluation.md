@@ -1,6 +1,6 @@
 ## Introduction
 
-In this section we evaluate the effectiveness of our search engine. This is done by a variety of measures such as measuring the the mean Precision@10 over five queries. Relevance judgments are done by two judges and their agreement is measured using Cohen's Kappa.
+In this section we evaluate the effectiveness of our search engine. This is done by a variety of measures such as measuring the the mean Precision@10 over five queries. Relevance judgments are made by two judges for five information needs and their agreement is measured using Cohen's Kappa.
 
 ## Queries
 <pre>
@@ -271,8 +271,7 @@ Cohen's kappa score is used in statistics to measure inter-rate agreements betwe
 For these measurements we used the relevancy data of judge 2. 
 
 Precision: 11/39 <br>
-MAP-score: 0.658<br>
-### Cannot be MAP because we cannot determine how many relevant documents there are in the entire collection.
+Precision@10 averaged over five information needs: 0.658<br>
 ### Also, I don't think that 11/39 is the micro-precision over queries (number of tp is 11 and the tp+fp is 50 (over all queries))
  
 ## Conclusion
