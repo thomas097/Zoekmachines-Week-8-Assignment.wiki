@@ -18,7 +18,7 @@ Additionally, word clouds seem to make most sense when the artist field is used:
 1. An example of issuing "Beyonce" in the artist field:<br>
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/beyonce_wordcloud.png)
 
-2. A general "Lose yourself" query in the song title field which shows quite well what the query means:<br>
+2. A general "Lose yourself" query in the song title field which shows bits and pieces of Eminem's Lose Yourself quite well:<br>
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/lose_yourself_wordcloud.png)
 
 3. Another general term "love" used in the lyrics field which seem to indicate what the collection has to say about the query quite well:<br>
