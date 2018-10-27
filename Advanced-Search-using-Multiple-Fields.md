@@ -51,10 +51,10 @@ In short, we use the following operator scheme to obtain the best results:
 Also, note that we use again use the "must" key to indicate that a document has to satisfy all queries specified by the user. The reason for this design choice is that users who search for music by means of the advanced options (using artist or song title) often know exactly what song they are looking for. Therefore, the additional information provided by the user in the advanced search setting can be seen as some sort of necessary condition for a match. Matches are furthermore ranked based on the extent of the match based on the internal ranking scheme used in Elasticsearch.
 
 ## Example queries and results
-Result of searching "rap god" in the song title field:
+**EXAMPLE 1**: First three result of searching for "rap god" in the song title field:
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/rap_god_res.png)<br>
 
-Result of searching "zij gelooft in mij" in the song title field:
+**EXAMPLE 2**: First three results of searching "zij gelooft in mij" in the song title field:
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/zij_gelooft_in_mij_res.png)
 
 Note that "Andras Hazes" is in fact "Andre Hazes" (A mistake in the data set, and yes, this has been verified to be the case).
