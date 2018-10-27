@@ -23,7 +23,7 @@ The search engine implements various features such as advanced **multi-field sea
 ---
 
 ## Table of Contents  
-An in-depth explanation of each part of Moogle can be found in the following sections. We discuss the Moogle UI, how it is implemented under the hood with Elastic Search and how our design choices aid the user in finding the songs they are looking for:<br>
+An in-depth explanation of each part of Moogle can be found in the following sections. We discuss the Moogle UI, how it is implemented under the hood with Elasticsearch and how our design choices aid the user in finding the songs they are looking for:<br>
 
 [1. Google-like Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP)  
 [2. Advanced Search with Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields)  
