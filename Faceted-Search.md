@@ -45,6 +45,7 @@ The faceted search is implemented using Elasticsearch's Aggregations (successor 
     },
     "size": N
 }
+```
 The creation of the multi-field query ```list``` is left out of the pseudo code for simplicity. Aggregations (or "aggs") returns for each possible keyword in some song attribute how many documents it contains. This allows us to create our facet box. By selecting a facet value we can update the ```list``` of queries using strict Boolean AND-semantics (equivalent to the artist search field).
 
 
