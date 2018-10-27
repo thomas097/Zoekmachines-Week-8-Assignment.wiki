@@ -52,4 +52,4 @@ The creation of the multi-field query ```list``` is left out of the pseudo code 
 ## Evaluation
 Our implementation of facets works very well. However, it does occasionally occur that selecting a facet does not do anything inherently useful. This is the case with, for example, when the query "Eminem" is issued using the artist field. Two possible facet values are then possible for the ARTIST facet, namely "Eminem" and "Eminem D12" (the rap formation). If the user selects "Eminem D12", then the results are as you would expect (just songs by "D12"). However, if the user selects "Eminem", then nothing happens. This is because "Eminem D12" is a subset of the "Eminem" facet. Even though it does not do anything useful for the user, it may aid the user is understanding the song collection better (and therefore it is left in as a feature).
 
-Next section: (Evaluating the Search Engine)[https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation]
+Next section: [Evaluating the Search Engine](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)
