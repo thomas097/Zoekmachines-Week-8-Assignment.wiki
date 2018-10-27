@@ -35,3 +35,5 @@ These problems are unfortunately a result of the domain. It could in theory be a
 
 ## Evaluation
 As mentioned, the word clouds seem to be quite informative in many cases. However, there are cases in which the word cloud makes less sense. If the query is very underspecified (only containing very general or ambiguous terms), then the word cloud will contain words that bare no real relation to each other. In these cases it is very hard to interpret the word cloud (for example the "dog" lyric query in word cloud 4 denoting either the animal or unpleasant person). 
+
+Next section: [Timeline](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline)
