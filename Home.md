@@ -10,6 +10,10 @@ Tim Frohlich (11233982)<br>
 
 **Presentation**: [link](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/Zoekmachines_Presentatie.pdf)
 
+**Coursera Honor Code**:<br>
+[Link 1](https://i.imgur.com/5agchtw.jpgm) and 
+[Link 2](https://i.imgur.com/kBjXR2Q.jpg)
+
 ---
 
 ## TL;DR
