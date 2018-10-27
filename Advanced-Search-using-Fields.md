@@ -12,7 +12,8 @@ It is possible to search in multiple fields at once or in one field alone (figur
 
 To enable the user to search in multiple fields it is necessary to augment the query as given in section 1: Elasticsearch should now aim to match songs with multiple fields as opposed to just a single field. This has been implemented as a query with the following format (in pseudo code):
 ```
-# creates list of attribute constraints such as 'artist' = 'Eminem' and 'genre' = 'hiphop'
+# creates list of attribute constraints such as 
+# 'artist' = 'Eminem' and 'genre' = 'hiphop'
 list = []
 for field, query, operator in fields:
     if the query is not empty:
