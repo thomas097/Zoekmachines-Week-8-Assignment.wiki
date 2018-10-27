@@ -11,9 +11,9 @@ A word cloud is created using the follow procedure:
 5. Take top k terms with respect to the idf values calculated for the terms.
 6. Create a word cloud using the Python library ```wordcloud```. Words with higher idf are considered more important and are displayed larger in the word cloud.
 
-The value of k (the number of words that are displayed) is set to 40 by default. This works well with queries for which many results are returned: the user can then use some of these words to refine their query. However, it works less well when only few documents are shown in the result list: In this case, there are not enough informative words and fairly common words, such as 'walk' or 'see' start to creep in.<br>
+The value of k, the number of words that are displayed in the word cloud, is set to 40 by default. This works well with queries for which many results are returned: the user can then use some of these words to refine their query. However, it works less well when only few documents are shown in the result list: In this case, there are not enough informative words and fairly common words, such as 'walk' or 'see' start to creep in.<br>
 
-Additionally, word clouds seem to make more sense when the artist field was used. This is fairly trivial, because many artists have a unique style, while song lyrics snippets and song titles never do. For example, Beyonce has a clear style (related to pop music), while a lyric such as "see your halo" does not. 
+Additionally, word clouds seem to make more sense when the artist field is used: many artists have a unique style, while song lyrics snippets and song titles never really do. For example, Beyonce has a clear style (related to pop music), while a lyric such as "see your halo" does not. 
 
 ## Examples
 1. A pretty emotional example of "Beyonce" in the artist field:<br>
@@ -29,4 +29,4 @@ Additionally, word clouds seem to make more sense when the artist field was used
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/dog_wordcloud.png)
 
 ## Evaluation
-As mentioned, the word clouds seem to be quite informative in many cases. However, there are cases in which the word cloud makes less sense. If the query is very underspecified (only containing very general terms), then the word cloud will contain words that bare no real relation to each other. In these cases it is very hard to interpret the word cloud (for example the "dog" lyric query in word cloud 4). 
+As mentioned, the word clouds seem to be quite informative in many cases. However, there are cases in which the word cloud makes less sense. If the query is very underspecified (only containing very general or ambiguous terms), then the word cloud will contain words that bare no real relation to each other. In these cases it is very hard to interpret the word cloud (for example the "dog" lyric query in word cloud 4 denoting either the animal or unpleasant person). 
