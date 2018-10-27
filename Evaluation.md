@@ -3,6 +3,7 @@
 In this section we evaluate the effectiveness of our search engine. This is done by a variety of measures such as measuring the the mean Precision@10 over five queries. Relevance judgments are made by two judges for five information needs and their agreement is measured using Cohen's Kappa.
 
 ## Evaluation Queries
+Five queries with different levels of difficulty had been prepared for evaluation:
 <pre>
 &lt;topic number="1"  >
     &lt;query>Lose yourself mom's spaghetti&lt;/query>
@@ -284,4 +285,4 @@ The precision@10 averaged over five information needs comes down to 0.28. This s
 ?????????   Change the ranking of your system, compute the average precision at 10 using your 5 queries, compare the results to your old system, and EXPLAIN what is going on.  ???????????
  
 ## Conclusion
-These results are not the greatest in terms of the absolute effectiveness of the system. This is partly due the short queries in comparison of the large lyrics we search in. It happens frequently that some words from the query occur in lyrics without being very descriptive for the song. However, with faceted search capabilities, the amount of returned  false positives can be minimized, which most of the time helps the system in finding the desired results. 
+These results are not the greatest in terms of the absolute effectiveness of the system. This is partly due the short queries in comparison of the large lyrics we search in (It happens frequently that some words from the query occur in lyrics without being very descriptive for the song) and the domain in which we search (often only a small set of songs satisfy the information need). However, with faceted search capabilities, the amount of returned  false positives can be minimized, which most of the time helps the system in finding the desired results. 
