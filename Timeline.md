@@ -18,4 +18,6 @@ To display our timeline (and Wordcloud), on the search engine result page, we ch
 ## Evaluation
 Our resulting timelines seem to be reasonable for newer artists and songs like in the example 1 of "Eminem" where we can see that Eminem has been an active artist ever since the early 2000's. However, the resulting timelines for artists and bands that where active longer ago, are less intuitive. This is demonstrated by example 2 where the timeline indicates that "The Doors" where very active in 1978, 2006 and 2007, which is remarkable because their lead singer Jim Morisson died in 1971. These types of results can be explained by the fact that these dates represent the release date of remastered editions of songs and albums released longer ago, so the problem lies within our dataset and not in the generation of the timeline. A possible fix could be scraping dates from Wikipedia pages of the song if they are available (scraping infoboxes would be good for this).
 
-Next section: [Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search)
+---
+
+**Next section**: [Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search)
