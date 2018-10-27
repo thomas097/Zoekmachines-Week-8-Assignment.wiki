@@ -272,6 +272,8 @@ For these measurements we used the relevancy data of judge 2.
 
 Precision: 11/39 <br>
 MAP-score: 0.658<br>
-
+### Cannot be MAP because we cannot determine how many relevant documents there are in the entire collection.
+### Also, I don't think that 11/39 is the micro-precision over queries (number of tp is 11 and the tp+fp is 50 (over all queries))
+ 
 ## Conclusion
 These results are not the greatest, this is due the short queries in comparison of the large lyrics we search in. It happens very often that some words from the query occur in lyrics without being very descriptive for the song. However with the facets, the returned docs can be minimized, which most of the times end up in finding the desired results. 
