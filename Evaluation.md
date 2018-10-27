@@ -287,6 +287,8 @@ The precision@10 averaged over five information needs comes down to 0.28. This s
 ## Conclusion
 These results are not the greatest in terms of the absolute effectiveness of the system. This is partly due the short queries in comparison of the large lyrics we search in (It happens frequently that some words from the query occur in lyrics without being very descriptive for the song) and the domain in which we search (often only a small set of songs satisfy the information need). However, with faceted search capabilities, the amount of returned  false positives can be minimized, which most of the time helps the system in finding the desired results. 
 
+Note that the calculations are different from those on the slides of the presentation. This is because we have improved upon the search engine after the presentation had been done.
+
 ---
 
 **Optional follow-up section**: [Wikipedia Linking and Notes on Indexing](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Wikipedia-Linking-and-Indexing)
