@@ -30,7 +30,7 @@ Clicking on a result will expand the song document and show the lyrics in full (
 **Figure 4**: A small section of the search engine result page in which a song result is expanded to show the full song lyrics (only a small piece of lyrics is shown in this image). 
 
 Additionally, a bar with **query statistics** is shown on the top of the SERP. By clicking this bar, various statistics will be displayed, such as the number of query hits, a **timeline** and a **word cloud** for the query results. For more details on the query statistics I refer you to the sections on [word clouds](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Query-Results-as-WordClouds) and [timelines](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline) which covers these in detail.<br>
-An additional part of the SERP is devoted to **faceted search** which can be used to narrow down the results found by the keyword search fields. More on this in the section on [faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search).
+An additional part of the SERP is devoted to **faceted search** which can be used to narrow down the results found by the keyword search fields. More on this in the section on [faceted search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search).
 
 ## Implementation details
 Having discussed the general UI of the Moogle search engine, we devote the remainder of this section to the implementation of the most basic search capability: searching through lyrics. When the user issues a search query, for example "Lose yourself mom's spaghetti", it is passed on to ```search``` function from the Python Elasticsearch API. This function takes a query of the following form:
