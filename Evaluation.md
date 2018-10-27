@@ -2,7 +2,7 @@
 
 In this section we evaluate the effectiveness of our search engine. This is done by a variety of measures such as measuring the the mean Precision@10 over five queries. Relevance judgments are made by two judges for five information needs and their agreement is measured using Cohen's Kappa.
 
-## Queries
+## Evaluation Queries
 <pre>
 &lt;topic number="1"  >
     &lt;query>Lose yourself mom's spaghetti&lt;/query>
@@ -47,6 +47,8 @@ In this section we evaluate the effectiveness of our search engine. This is done
 </pre>
 
 ## Results
+Two judges have evaluated the initial effectiveness of the system. Their relevance judgments can be found in the tables below (for each of the five queries given above):
+
 Judge 1:<br>
 <table class="tg">
   <tr>
@@ -258,6 +260,12 @@ Judge 2:
   </tr>
 </table><br>
 
+Clear judgment **guidelines** had been set up before judging the relevance of the search results:
+* The queries request a particular song (the exact song is trivially deemed relevant).
+* Any cover is deemed relevant (Whether it is covered by some independent artist, TV show or from a movie).
+* Remixes are also deemed relevant.
+* All other results are non-relevant results.
+
 ## Kappa Score
 The Kappa score for the judges is (P_A-P_E)/(1-P_E) = (1-0.5968)/1-0.5968) = 1<br>
 P_A = (14 + 36)/50 = 47/50 = 1 <br>
@@ -273,6 +281,7 @@ While our kappa score is 1, and the judges judged every thing in the same way, w
 The precision@10 averaged over five information needs comes down to 0.28. This seems quite low, but is expected. As mentioned in the section on 1 on [basic search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP), users are often not recall-oriented. Users and their information needs are generally satisfied by a single song or a small collection of songs often less than 10 documents in size. Therefore, precision@10 may not be a correct measure for this collection, there are simply not enough songs that are relevant.
 
 ## Ranking Optimization
+?????????   Change the ranking of your system, compute the average precision at 10 using your 5 queries, compare the results to your old system, and EXPLAIN what is going on.  ???????????
  
 ## Conclusion
 These results are not the greatest in terms of the absolute effectiveness of the system. This is partly due the short queries in comparison of the large lyrics we search in. It happens frequently that some words from the query occur in lyrics without being very descriptive for the song. However, with faceted search capabilities, the amount of returned  false positives can be minimized, which most of the time helps the system in finding the desired results. 
