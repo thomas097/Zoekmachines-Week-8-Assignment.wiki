@@ -26,7 +26,7 @@ The search engine implements various features such as advanced **multi-field sea
 An in-depth explanation of each part of the assignment can be found in the following sections. We discuss the Moogle UI, how it is implemented under the hood with Elasticsearch and how our design choices aid the user in finding the songs they are looking for:<br>
 
 [1. Google-like Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP)  
-[2. Advanced Search with Multiple Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields)  
+[2. Advanced Search with Multiple Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Multiple-Fields)  
 [3. Query Results as Word Clouds](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Query-Results-as-WordClouds)  
 [4. Timelines](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline)  
 [5. Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search)  
