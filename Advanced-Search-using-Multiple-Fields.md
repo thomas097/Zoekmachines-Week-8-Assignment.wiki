@@ -38,7 +38,7 @@ Now, this list on field-query pairs can be placed into the simple search query f
 **Figure 7**: Adapted query for multi-field matching of songs. Note that again, aggregations (used for faceted search) is left out.
 
 Note the additional "operator" key. For the advanced search implementation we have experimented with various operator schemes and found a **conjunctive query** to work well for the artist field:<br>
-When a user enters an artist or band name (say "Panic at the Disco"), he or she is probably only interested in that band or artist (and not bands or artists what have a similar name, such as "The Disco"). We therefore want to ensure that other bands are not included at all. Normally, one would use a **phrase query** for this task, but we found that phrase queries were too restrictive: there are examples of artist names in which their first and last name are swapped in the data set (phrase queries would fail in these cases).<br>
+When a user enters an artist or band name (say "Panic at the Disco"), he or she is probably only interested in that band or artist (and not bands or artists what have a similar name, such as "The Disco"). We therefore want to ensure that all terms in the artist/band name occur and that other bands are not included at all. Normally, one would use a **phrase query** for this task, but we found that phrase queries were too restrictive: there are examples of artist names in which their first and last name are swapped in the data set (phrase queries would fail in these cases).<br>
 
 **Disjunctive queries** work well for the lyrics and song title fields, because a user may often be unsure of what exactly was said in the song they desire to find:<br>
 Say, a user wants to find "Halo" by Beyonce, and believes the song to contain "has seen your halo". If we would use this query only, then the system will not return a relevant song when using conjunctive semantics ("seen" is not included in the song). However, the user might be satisfied with a song that closely resembles the lyrics in mind, such as a song containing "your halo" only (which in fact matches the Beyonce song) or a cover (which has changed the lyrics slightly).<br>
@@ -50,7 +50,7 @@ In short, we use the following operator scheme to obtain the best results:
 
 Also, note that we use again use the "must" key to indicate that a document has to satisfy all queries specified by the user. The reason for this design choice is that users who search for music by means of the advanced options (using artist or song title) often know exactly what song they are looking for. Therefore, the additional information provided by the user in the advanced search setting can be seen as some sort of necessary condition for a match. 
 
-Matches are furthermore ranked based on the extent of the match based on the internal ranking scheme used in Elasticsearch. The results list is ranked such that songs are ranked higher with the number of query terms they contain (i.e. more query terms equaling a higher ranking score).
+Matches are furthermore ranked based on the extent of the match based on the internal ranking scheme used by Elasticsearch. The results list is ranked such that songs are ranked higher with the number of query terms they contain (i.e. more query terms equaling a higher ranking score).
 
 ## Example queries and results
 **EXAMPLE 1**: First three result of searching for "rap god" in the song title field:
