@@ -1,5 +1,5 @@
 ## Introduction
-In this section we briefly discuss the Wikipedia linking method (for augmenting songs with their Wikipedia URLs) and index creation.
+In this section we briefly discuss the Wikipedia linking method (for augmenting songs with their Wikipedia URLs) and discuss some details on index creation.
 
 ## Wikipedia linking
 To assign Wikipedia links to songs in the _380.000 lyrics from Metrolyrics_ data set, it is necessary to get a list of all Wikipedia pages about songs. Luckily for us, Wikipedia has a nifty category system in the form of a **directed acyclic graph** which allows us to get all Wikipedia pageIDs (unique page identifiers) of one category by traversing the subtree rooted at that category down to the lowest nodes. Doing this for [Category:Songs by year](https://en.wikipedia.org/wiki/Category:Songs_by_year) allows us to get a significant number of song page pageIDs. These pageIDs have been used to obtain page URLs, titles and summaries (first 300 characters from first paragraph) via the **Wikimedia API**.
