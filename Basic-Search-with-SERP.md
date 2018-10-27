@@ -8,7 +8,7 @@ The Moogle search engine consists of three main pages: the **homepage**, the **s
 2. An **artist field** (top) for specifying the name of the artist or band that performed the song. 
 3. A **song title field** (bottom) in which the user can specify the name of the song.<br>
 
-These three fields can be used all at once or separately, that is, not all fields have to be filled in to start the search (just filling in one or two fields works fine). The artist and song title fields are considered part of the _advanced search capabilities_ of the search engine. More on how these two additional fields are implemented in section 2 on [Advanced Search with Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields).
+These three fields can be used all at once or separately, that is, not all fields have to be filled in to start the search (just filling in one or two fields works fine). The artist and song title fields are considered part of the _advanced search capabilities_ of the search engine. More on how these two additional fields are implemented in section 2 on [Advanced Search with Multiple Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields).
 
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/homepage_suggestions.png)<br>
 **Figure 1**: The homepage consisting of three search fields.<br>
