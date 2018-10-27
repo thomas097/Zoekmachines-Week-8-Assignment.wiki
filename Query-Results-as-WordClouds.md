@@ -38,4 +38,4 @@ As mentioned, the word clouds seem to be quite informative in many cases. Howeve
 
 ---
 
-**Next section**: [Timeline](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline)
+**Next section**: [Timelines](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline)
