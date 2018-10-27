@@ -57,7 +57,7 @@ Result of searching "rap god" in the song title field:
 Result of searching "zij gelooft in mij" in the song title field:
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/zij_gelooft_in_mij_res.png)
 
-Note that "Andras Hazes" is in fact "Andre Hazes" (A mistake in the data set).
+Note that "Andras Hazes" is in fact "Andre Hazes" (A mistake in the data set, and yes, this has been verified).
 
 ## Evaluation 
 The implementation of advanced search, using the various operators for different fields and the "must" restriction, seems to work quite well in many cases (see examples above). Setting the AND operator for the artist field increases precision a lot (using the OR-operator on this field results in terrible search results).
