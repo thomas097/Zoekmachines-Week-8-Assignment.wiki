@@ -26,11 +26,11 @@ The search engine implements various features such as advanced **multi-field sea
 An in-depth explanation of each part of the assignment can be found in the following sections. We discuss the Moogle UI, how it is implemented under the hood with Elasticsearch and how our design choices aid the user in finding the songs they are looking for:<br>
 
 [1. Google-like Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP)  
-[2. Advanced Search with Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields)  
-[3. Query Results as Word Cloud](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Query-Results-as-WordClouds)  
-[4. Timeline](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline)  
+[2. Advanced Search with Multiple Fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields)  
+[3. Query Results as Word Clouds](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Query-Results-as-WordClouds)  
+[4. Timelines](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Timeline)  
 [5. Faceted Search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Faceted-Search)  
-[6. Evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)  
+[6. Search Engine Evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)  
 
 A small section is devoted to the process of linking Wikipedia pages with the Metrolyrics data set. Some notes on indexing are also briefly discussed:  
 [7. Linking Wikipedia with Metrolyrics and Indexing](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Wikipedia-Linking-and-Indexing)
