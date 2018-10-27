@@ -56,4 +56,4 @@ The only downside, which is inherent to the domain of music search, is that very
 
 ---
 
-Next section: [Advanced Search using multiple fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields).
+**Next section**: [Advanced Search using multiple fields](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Advanced-Search-using-Fields).
