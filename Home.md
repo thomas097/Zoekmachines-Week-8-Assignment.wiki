@@ -50,7 +50,7 @@ A demo version of the search engine has been provided. We do not have access to 
 4. Download the _indexing.zip_ from [Google Drive](https://drive.google.com/open?id=1d7WqPZBAyFQSIvCNhTL2I-e4yTCTFeKT) and extract it. The zip file size was too large (99 MB) to fit on Github as a single file and is therefore hosted on Google Drive. 
 5. Run _metrolyrics_to_index.py_ to build the index called _songs_. This process may take a little bit, but in our experience it took somwhere around two minutes.
 
-At this point, the index has been created and the previous 5 steps do not have to be repeated again, given you will use the default _similarity_ build into Elasticsearch. If you would like to test Okapi BM25 (as we did in the second part of our [evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)  ), then you should uncomment the code section in _metrolyrics_to_index.py_ and run the indexing script again.
+At this point, the index has been created and the previous 5 steps do not have to be repeated again, given you will use the default _similarity_ build into Elasticsearch. If you would like to test Okapi BM25 (as we did in the second part of our [evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)), then you should uncomment the code in _metrolyrics_to_index.py_ and run the _metrolyrics_to_index.py_ script again.
 
 Given either the default or Okapi BM25 has been run, it is now possible to run the Moogle demo:<br>
 
