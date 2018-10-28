@@ -59,7 +59,7 @@ Two judges have evaluated the initial effectiveness of the system. In this versi
             }
         }
 </pre>
- We let two judges evaluate the relevance of the results for the five queries given above, which resulted in the following tables:
+ We let two judges evaluate the relevance of the results for the five queries given above, of which the results are displayed in the following tables:
 
 Judge 1:<br>
 <table class="tg">
