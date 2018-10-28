@@ -49,7 +49,7 @@ A demo version of the search engine has been provided. We do not have access to 
 3. Start up Elasticsearch by opening a terminal, _cd_-ing into _elasticsearch-6.4.2/_ and running _./bin/elasticsearch_ (that is, the usual procedure).
 4. Download the _indexing.zip_ from [Google Drive](https://drive.google.com/open?id=1d7WqPZBAyFQSIvCNhTL2I-e4yTCTFeKT) and extract it. The zip file size was too large (99 MB) to fit on Github as a single file and is therefore hosted on Google Drive. 
 5. Run _metrolyrics_to_index.py_ to build the index called _songs_. There are two options here when indexing: 
-    * The default similarity: **BM25**.
+    * The default similarity, namely Okapi BM25.
     * The adapted similarity (as used in the second part of our [evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)). In this case it is necessary to uncomment the designated code block in _metrolyrics_to_index.py_. It is adviced to stick to the default for now.
 
 This process may take a little bit, but in our experience it took somewhere around two minutes. Once this process has been finished, it is possible to run the Moogle demo:<br>
