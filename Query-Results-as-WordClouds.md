@@ -5,7 +5,7 @@ As mentioned in the first section on the UI, Moogle calculates for each query a 
 ## Word Clouds
 A single word cloud is created for a list of retrieved songs using the follow procedure:
 1. Create a list of all song lyrics returned by the system (capped at 1000 songs for efficiency reasons).
-2. Normalize the songs lyrics (mainly punctuation removal).
+2. Normalize all song lyrics (mainly punctuation removal).
 3. Create a **set of terms** (the set of all unique words).
 4. For each term in this set of terms, determine in how many songs it occurs in the collection of songs (i.e. document frequency) and calculate from this and the total number of documents in the collection its **inverse document frequency** (idf).
 5. Take top k terms with respect to the idf values calculated for the terms.
