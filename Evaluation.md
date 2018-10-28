@@ -284,8 +284,106 @@ While our kappa score is 1, and the judges judged every thing in the same way, w
 The precision@10 averaged over five information needs comes down to 0.28. This seems quite low, but is expected. As mentioned in the section on 1 on [basic search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP), users are often not recall-oriented. Users and their information needs are generally satisfied by a single song or a small collection of songs often less than 10 documents in size. Therefore, precision@10 may not be a correct measure for this collection, there are simply not enough songs that are relevant.
 
 ## Alternative ranking results
+To obtain a different ranking in our system we choose to implement a different similarity measure, namely BM25. This means our index had to be made again with this similarity measure as a property to overwrite the default similarity measure tf-idf. After this was done we let two judges evaluate the same five queries as with the original similarity measure to allow a comparison of the two. This resulted in the following relevance judgements:
+
+Judge 1:<br>
+<table class="tg">
+  <tr>
+    <th></th>
+    <th>Q1</th>
+    <th>Q2</th>
+    <th>Q3</th>
+    <th>Q4</th>
+    <th>Q5</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>N</td>
+    <td>R</td>
+    <td>R</td>
+    <td>R</td>
+    <td>N</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>N</td>
+    <td>R</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>N</td>
+    <td>R</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>R</td>
+    <td>R</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>R</td>
+    <td>R</td>
+    <td>N</td>
+    <td>N</td>
+    <td>R</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>R</td>
+    <td>R</td>
+    <td>N</td>
+    <td>N</td>
+    <td>R</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>N</td>
+    <td>R</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+    <td>N</td>
+  </tr>
+</table>
+
+
+
 ## Alternative ranking Kappa Score
 ## Alternative ranking Precision
+
+
 ## Conclusion
 These results are not the greatest in terms of the absolute effectiveness of the system. This is partly due the short queries in comparison of the large lyrics we search in (It happens frequently that some words from the query occur in lyrics without being very descriptive for the song) and the domain in which we search (often only a small set of songs satisfy the information need). However, with faceted search capabilities, the amount of returned  false positives can be minimized, which most of the time helps the system in finding the desired results. 
 
