@@ -48,7 +48,15 @@ Five queries with different levels of difficulty had been prepared for evaluatio
 </pre>
 
 ## Results
-Two judges have evaluated the initial effectiveness of the system. Their relevance judgments can be found in the tables below (for each of the five queries given above):
+Two judges have evaluated the initial effectiveness of the system. In this version our query was as followed:
+<pre>
+"query": {
+            "bool": {
+                "should": [{"match": {"lyrics": lyrics}},
+ {"match": {"song_title": song_title}}, {"match": {"artist": {"query": artist, "operator": "or"}}}]
+            }
+        }
+</pre>
 
 Judge 1:<br>
 <table class="tg">
