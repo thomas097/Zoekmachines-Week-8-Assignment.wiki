@@ -40,19 +40,19 @@ A small section is devoted to the process of linking Wikipedia pages with the Me
 ## Using the Demo
 A demo version of the search engine has been provided. We do not have access to the hardware to run it online, therefore it has to be run locally. To use it, the following steps have to be taken:
 1. Install dependencies for Python 3 (using pip3 install \<name\>):
-* flask
-* wordcloud 
-* matplotlib
-* elasticsearch
-* numpy
+    * flask
+    * wordcloud 
+    * matplotlib
+    * elasticsearch
+    * numpy
 2. Make sure the latest version of Elasticsearch has been downloaded and extracted somewhere on your machine (Elasticsearch version 6.4.2 should suffice).
 3. Start up Elasticsearch by opening a terminal, _cd_-ing into _elasticsearch-6.4.2/_ and running _./bin/elasticsearch_ (that is, the usual procedure).
 4. Download the _indexing.zip_ from [Google Drive](https://drive.google.com/open?id=1d7WqPZBAyFQSIvCNhTL2I-e4yTCTFeKT) and extract it. The zip file size was too large (99 MB) to fit on Github as a single file and is therefore hosted on Google Drive. 
-5. Run _metrolyrics_to_index.py_ to build the index called _songs_. This process may take a little bit, but in our experience it took somwhere around two minutes.
+5. Run _metrolyrics_to_index.py_ to build the index called _songs_. There are two options here when indexing: 
+    * The default similarity: **BM25**.
+    * The adapted similarity (as used in the second part of our [evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)). In this case it is necessary to uncomment the designated code block in _metrolyrics_to_index.py_. It is adviced to stick to the default for now.
 
-At this point, the index has been created and the previous 5 steps do not have to be repeated again, given you will use the default _similarity_ build into Elasticsearch. If you would like to test the other similarity (as we did in the second part of our [evaluation](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Evaluation)), then you should uncomment the code in _metrolyrics_to_index.py_ and run the _metrolyrics_to_index.py_ script again.
-
-Given that the previous steps have been executed, it is now possible to run the Moogle demo:<br>
+This process may take a little bit, but in our experience it took somewhere around two minutes. Once this process has been finished, it is possible to run the Moogle demo:<br>
 
 6. Make sure that Elasticsearch is (still) running.<br>
 7. Download the Flask demo [_Demo version.zip_](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/Demo%20version.zip) from the repository, extract it and _cd_ into the new folder. <br>
