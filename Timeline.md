@@ -3,7 +3,7 @@ For most of the songs in the data set there is data on their date of release. We
 
 ## Timeline
 The generation of the timeline is a relatively trivial procedure which works as follows:
-1. Create a list of all song lyrics returned by the system.
+1. Create a list of all songs returned by the system.
 2. For each unique value for the years obtain their total count using a Counter.
 3. Display the resulting years and corresponding counts in a bar plot using matplotlib.
 
