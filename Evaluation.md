@@ -284,7 +284,7 @@ While our kappa score is 1, and the judges judged every thing in the same way, w
 The precision@10 averaged over five information needs comes down to 0.28. This seems quite low, but is expected. As mentioned in the section on 1 on [basic search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP), users are often not recall-oriented. Users and their information needs are generally satisfied by a single song or a small collection of songs often less than 10 documents in size. Therefore, precision@10 may not be a correct measure for this collection, there are simply not enough songs that are relevant.
 
 ## Alternative ranking results
-To obtain a different ranking in our system we chose to implement a different similarity measure, namely BM25. This means our index had to be recalculated with this similarity measure as a property to overwrite the default similarity measure (which included tf-idf). After this was done we let two judges evaluate the same five queries as with the original similarity measure to allow a comparison of the two. This resulted in the following relevance judgements:
+To obtain a different ranking in our system we chose to implement a different similarity measure, namely DFR which is a similarity that implements the divergence from randomness framework. This means our index had to be recalculated with this similarity measure as a property to overwrite the default similarity measure (which included tf-idf). After this was done we let two judges evaluate the same five queries as with the original similarity measure to allow a comparison of the two. This resulted in the following relevance judgements:
 
 Judge 1:<br>
 <table class="tg">
@@ -391,7 +391,7 @@ Judge 2:<br>
   <tr>
     <td>1</td>
     <td>N</td>
-    <td>N</td>
+    <td>R</td>
     <td>N</td>
     <td>R</td>
     <td>N</td>
@@ -400,7 +400,7 @@ Judge 2:<br>
     <td>2</td>
     <td>N</td>
     <td>R</td>
-    <td>N</td>
+    <td>R</td>
     <td>N</td>
     <td>N</td>
   </tr>
@@ -408,7 +408,7 @@ Judge 2:<br>
     <td>3</td>
     <td>N</td>
     <td>R</td>
-    <td>R</td>
+    <td>N</td>
     <td>N</td>
     <td>N</td>
   </tr>
@@ -426,7 +426,7 @@ Judge 2:<br>
     <td>R</td>
     <td>N</td>
     <td>N</td>
-    <td>R</td>
+    <td>N</td>
   </tr>
   <tr>
     <td>6</td>
@@ -434,12 +434,12 @@ Judge 2:<br>
     <td>R</td>
     <td>N</td>
     <td>N</td>
-    <td>N</td>
+    <td>R</td>
   </tr>
   <tr>
     <td>7</td>
     <td>N</td>
-    <td>N</td>
+    <td>R</td>
     <td>N</td>
     <td>N</td>
     <td>R</td>
@@ -455,7 +455,7 @@ Judge 2:<br>
   <tr>
     <td>9</td>
     <td>N</td>
-    <td>R</td>
+    <td>N</td>
     <td>N</td>
     <td>N</td>
     <td>N</td>
@@ -463,14 +463,44 @@ Judge 2:<br>
   <tr>
     <td>10</td>
     <td>N</td>
-    <td>N</td>
+    <td>R</td>
     <td>N</td>
     <td>N</td>
     <td>N</td>
   </tr>
 </table>
 
+
+<table class="tg">
+  <tr>
+    <th class="tg-s268"></th>
+    <th class="tg-s268">Judge 1</th>
+    <th class="tg-s268"></th>
+    <th class="tg-0lax"></th>
+  </tr>
+  <tr>
+    <td class="tg-s268"> Judge 2</td>
+    <td class="tg-s268"></td>
+    <td class="tg-s268">Rel</td>
+    <td class="tg-0lax">Non Rel</td>
+  </tr>
+  <tr>
+    <td class="tg-s268"></td>
+    <td class="tg-s268">Rel</td>
+    <td class="tg-s268">15</td>
+    <td class="tg-0lax">0</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax"></td>
+    <td class="tg-0lax">Non Rel</td>
+    <td class="tg-0lax">0</td>
+    <td class="tg-0lax">35</td>
+  </tr>
+</table><br>
+
 ## Alternative ranking Kappa Score
+Again both judges agreed in all of the cases which leads to a kappa score of 1.
+
 ## Alternative ranking Precision
 
 
