@@ -1,5 +1,5 @@
 ## Introduction
-For most of the songs in the data set there is data on their date of release. We decided to plot the distribution of these year-values in a bar plot for each query which is entered by the user. This results in a graph which indicates in which year a given artist or band was most productive or in which years certain words were used more often within lyrics or song titles. 
+For most of the songs in the data set there is data on their date of release. We decided to plot the distribution of these year-values in a bar plot for each query which is entered by the user. This results in a figure indicating in which year a given artist or band was most productive or in which years certain words were used more often within lyrics or song titles (such as "swag" or "selfie"). 
 
 ## Timeline
 The generation of the timeline is a relatively trivial procedure which works as follows:
