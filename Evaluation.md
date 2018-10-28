@@ -502,10 +502,10 @@ Judge 2:<br>
 Again both judges agreed in all of the cases which leads to a kappa score of 1.
 
 ## Alternative ranking Precision
-
+The precision@10 averaged over five information needs comes down is equal to .3 which is slightly higher than the result with the original similarity measure. But because of the fact that the ranking contains some randomness, the small number of queries we tested and the small difference in precision@10 it is hard to say that this similarity measure is better for our search engine than the default measure. Therefore we have choosen to keep the default similarity measure of elastic search in our search engine.
 
 ## Conclusion
-These results are not the greatest in terms of the absolute effectiveness of the system. This is partly due the short queries in comparison of the large lyrics we search in (It happens frequently that some words from the query occur in lyrics without being very descriptive for the song) and the domain in which we search (often only a small set of songs satisfy the information need). However, with faceted search capabilities, the amount of returned  false positives can be minimized, which most of the time helps the system in finding the desired results. 
+Overall these results are not the greatest in terms of the absolute effectiveness of the system. This is partly due the short queries in comparison of the large lyrics we search in (It happens frequently that some words from the query occur in lyrics without being very descriptive for the song) and the domain in which we search (often only a small set of songs satisfy the information need). However, with faceted search capabilities, the amount of returned  false positives can be minimized, which most of the time helps the system in finding the desired results. 
 
 Note that the calculations are different from those on the slides of the presentation. This is because we have improved upon the search engine after the presentation had been done.
 
