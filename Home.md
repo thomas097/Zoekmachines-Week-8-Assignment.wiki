@@ -45,7 +45,7 @@ A demo version of the search engine has been provided. We do not have access to 
 * matplotlib
 * elasticsearch
 * numpy
-2. Make sure the latest version of Elasticsearch has been downloaded and extracted somewhere on your machine. Elasticsearch 6.4.2 should suffice.
+2. Make sure the latest version of Elasticsearch has been downloaded and extracted somewhere on your machine (Elasticsearch version 6.4.2 should suffice).
 3. Start up Elasticsearch by opening a terminal, _cd_-ing into _elasticsearch-6.4.2/_ and running _./bin/elasticsearch_ (that is, the usual procedure).
 4. Download the _indexing.zip_ from [Google Drive](https://drive.google.com/open?id=1d7WqPZBAyFQSIvCNhTL2I-e4yTCTFeKT) and extract it. The zip file size was too large (99 MB) to fit on Github as a single file and is therefore hosted on Google Drive. 
 5. Run _metrolyrics_to_index.py_ to build the index called _songs_. This process may take a little bit, but in our experience it took somwhere around two minutes.
