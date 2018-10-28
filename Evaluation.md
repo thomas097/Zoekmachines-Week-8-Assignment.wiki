@@ -2,7 +2,7 @@
 
 In this section we evaluate the effectiveness of our initial (un-optimized) version of the search engine and the version described in this wiki (optimized to obtain increased performance). In evaluating these two versions a variety of measures have been used such as measuring the the mean Precision@10 over five queries. Relevance judgments are made by two judges for five information needs and their agreement is measured using Cohen's Kappa.
 
-Evaluation is restricted to lyrics search only. With only five queries/information needs to evaluate with, using multiple combinations of fields would give a skewed idea of the system's performance: the performance values for precision would greatly depend on how many fields were used (more fields = more constrained search = higher precision). Therefore, precision in multi-field search is very dependent on the amount of knowledge the user is capable of issuing to the system. With this evaluation, we therefore assume that the user only has knowledge out the lyrics.<br>
+Evaluation is restricted to lyrics search only. With only five queries/information needs to evaluate with, using multiple combinations of fields would give a skewed idea of the system's performance: the performance values for precision would greatly depend on how many fields were used (more fields = more constrained search = higher precision). Therefore, precision in multi-field search is very dependent on the amount of knowledge the user is capable of issuing to the system. With this evaluation, we therefore assume that the user only has knowledge  of the lyrics.<br>
 
 
 ## Evaluation Queries
