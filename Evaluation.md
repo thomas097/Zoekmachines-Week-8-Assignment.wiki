@@ -51,7 +51,7 @@ Five queries with different levels of difficulty had been prepared for evaluatio
 </pre>
 
 ## Results
-Two judges have evaluated the effectiveness of our system. Their relevance judgments can be found in the tables below (for the five queries given above):
+Two judges have evaluated the effectiveness of our system. Their relevance judgments can be found in the tables below (for the five queries/information needs given above):
 
 Judge 1:<br>
 <table class="tg">
