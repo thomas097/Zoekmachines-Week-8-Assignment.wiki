@@ -54,7 +54,7 @@ Two judges have evaluated the initial effectiveness of the system. In this un-op
             "bool": {
                 "should": [{"match": {"lyrics": lyrics}},
                            {"match": {"song_title": song_title}}, 
-                           {"match": {"artist": {"query": artist, "operator": "or"}}}]
+                           {"match": {"artist": artist}}]
             }
         }
 </pre>
