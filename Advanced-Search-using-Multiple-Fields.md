@@ -10,6 +10,8 @@ It is possible to search in multiple fields at once or in one field alone (figur
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/homepage_suggestions.png)<br>
 **Figure 6**: The homepage containing our initial search fields. In this example, the artist field is filled with a query "Eminem" and the lyrics field is "Lose yourself".
 
+## Extending the Simple Search Query
+
 To enable the user to search in multiple fields it is necessary to augment the query as given in section 1: Elasticsearch should now aim to match songs with multiple fields as opposed to just a single field. This has been implemented as follows (in pseudo code):
 ```
 # creates list of attribute constraints such as 'song title' = 'Lose yourself'
