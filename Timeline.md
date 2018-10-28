@@ -4,8 +4,8 @@ For most of the songs in the data set there is data on their date of release. We
 ## Timeline
 The generation of the timeline is a relatively trivial procedure which works as follows:
 1. Create a list of all songs returned by the system.
-2. Loop over all songs and count how often any particular _year_ occurs using a Counter.
-3. Display the resulting years and corresponding counts in a bar plot using matplotlib.
+2. Loop over all songs and count how often any particular _year_ occurs using a ```Counter```.
+3. Display the resulting years and corresponding counts in a bar plot using ```matplotlib```.
 
 To display our timeline (and Wordcloud), on the search engine result page, we chose to store the plots locally in the _static/images_ folder. Initially, we gave every timeline a default name so that a new plot would replace the older already existing ones. This, however, lead to a problem involving the cache memory of our browser where the browser would assume that the newly generated image was the one it already had in memory and it would always display this old timeline. To fix this problem  we choose to add a random string of 5 upper or lowercase letters so that each image would have a unique name which prevents the browser from displaying older timelines with a very high probability.
 
