@@ -53,7 +53,8 @@ Two judges have evaluated the initial effectiveness of the system. In this versi
 "query": {
             "bool": {
                 "should": [{"match": {"lyrics": lyrics}},
- {"match": {"song_title": song_title}}, {"match": {"artist": {"query": artist, "operator": "or"}}}]
+                           {"match": {"song_title": song_title}}, 
+                           {"match": {"artist": {"query": artist, "operator": "or"}}}]
             }
         }
 </pre>
