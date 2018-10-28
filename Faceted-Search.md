@@ -1,7 +1,7 @@
 ## Introduction
 In this section we discuss **faceted search**, how to use faceted browsing in conjunction with search and how it is implemented under the hood.
 
-## How to use faceted search in Moogle
+## How to use Faceted Search in Moogle
 Underspecified or ambiguous queries (queries containing only very general terms) often result in a very large number of hits of which only ten are shown on the SERP. To narrow down this list it is possible to browse through the results using faceted browsing (figure 8).
 
 ![](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/blob/master/images/serp.png)
@@ -18,7 +18,7 @@ If the user selects a facet value and submits using the _Filter_ button, then th
 Note that the facets are strictly filter-based narrowing: documents are discarded from the results lists if they do not satisfy the facet constraint. As a result, the user can only select one facet value before submitting. This is to ensure that users are not left with an empty results list as a result of having selected multiple disjoint facets (facets that have an empty intersection). To narrow down using multiple filters, it is necessary to select a facet values sequentially (one at a time) and resubmit in between filters.
 
 ## Implementation
-The faceted search is implemented using Elasticsearch's Aggregations (successor to the Facets API). For each query we request additional information about so called 'buckets'. This information includes for each of our facets how many documents are in a facet when selecting a particular value. To this end, the advanced search query had to be extended again (to its final form):
+The faceted search is implemented using Elasticsearch's ```Aggregations``` (successor to the Facets API). For each query we request additional information about so called _buckets_. This information includes for each of our facets how many documents are in a results list when narrowing down on a particular value facet (how many results there are left after selecting the facet with a particular value). To this end, the advanced search query had to be extended to allow Elasticsearch to return this additional facet information:
 ```
 {
     "query": {
@@ -46,7 +46,7 @@ The faceted search is implemented using Elasticsearch's Aggregations (successor 
     "size": N
 }
 ```
-The creation of the multi-field query ```list``` is left out of the pseudo code for simplicity. Aggregations (or "aggs") returns for each possible keyword in some song attribute how many documents it contains. This allows us to create our facet box. By selecting a facet value we can update the ```list``` of queries using strict Boolean AND-semantics (equivalent to the artist search field).
+The creation of the multi-field query ```list``` is left out of the pseudo code for simplicity. Aggregations (or "aggs") returns for each possible keyword in some song attribute how many documents it contains. This allows us to create our facet box. By selecting a facet value we can update the ```list``` of queries using strict Boolean AND-semantics (in terms of implementation exactly equivalent to the artist search field).
 
 
 ## Evaluation
