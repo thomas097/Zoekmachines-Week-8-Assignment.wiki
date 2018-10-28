@@ -1,6 +1,6 @@
 ## Introduction
 
-In this section we evaluate the effectiveness of our search engine. This is done by a variety of measures such as measuring the the mean Precision@10 over five queries. Relevance judgments are made by two judges for five information needs and their agreement is measured using Cohen's Kappa.
+In this section we evaluate the effectiveness of our initial (un-optimized) version of the search engine and the version described in this wiki (optimized to obtain increased performance). In evaluating these two versions a variety of measures have been used such as measuring the the mean Precision@10 over five queries. Relevance judgments are made by two judges for five information needs and their agreement is measured using Cohen's Kappa.
 
 ## Evaluation Queries
 Five queries with different levels of difficulty had been prepared for evaluation:
@@ -48,8 +48,7 @@ Five queries with different levels of difficulty had been prepared for evaluatio
 </pre>
 
 ## Results
-Two judges have evaluated the initial effectiveness of the system. In this version our query was as followed:
-(Note that in this version we did not check whether an entry field contained any data entered by the user.)
+Two judges have evaluated the initial effectiveness of the system. In this un-optimized version our query was formalized as follows: (Note that in this version we did not check whether an entry field contained any data entered by the user.)
 <pre>
 "query": {
             "bool": {
