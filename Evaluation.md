@@ -284,7 +284,7 @@ While our kappa score is 1, and the judges judged every thing in the same way, w
 The precision@10 averaged over five information needs comes down to 0.28. This seems quite low, but is expected. As mentioned in the section on 1 on [basic search](https://github.com/thomas097/Zoekmachines-Week-8-Assignment/wiki/Basic-Search-with-SERP), users are often not recall-oriented. Users and their information needs are generally satisfied by a single song or a small collection of songs often less than 10 documents in size. Therefore, precision@10 may not be a correct measure for this collection, there are simply not enough songs that are relevant.
 
 ## Alternative ranking results
-To obtain a different ranking in our system we choose to implement a different similarity measure, namely BM25. This means our index had to be made again with this similarity measure as a property to overwrite the default similarity measure tf-idf. After this was done we let two judges evaluate the same five queries as with the original similarity measure to allow a comparison of the two. This resulted in the following relevance judgements:
+To obtain a different ranking in our system we chose to implement a different similarity measure, namely BM25. This means our index had to be recalculated with this similarity measure as a property to overwrite the default similarity measure (which included tf-idf). After this was done we let two judges evaluate the same five queries as with the original similarity measure to allow a comparison of the two. This resulted in the following relevance judgements:
 
 Judge 1:<br>
 <table class="tg">
