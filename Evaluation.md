@@ -300,7 +300,7 @@ Judge 1:<br>
     <td>1</td>
     <td>N</td>
     <td>R</td>
-    <td>R</td>
+    <td>N</td>
     <td>R</td>
     <td>N</td>
   </tr>
@@ -308,7 +308,7 @@ Judge 1:<br>
     <td>2</td>
     <td>N</td>
     <td>R</td>
-    <td>N</td>
+    <td>R</td>
     <td>N</td>
     <td>N</td>
   </tr>
@@ -330,7 +330,7 @@ Judge 1:<br>
   </tr>
   <tr>
     <td>5</td>
-    <td>R</td>
+    <td>N</td>
     <td>R</td>
     <td>N</td>
     <td>N</td>
@@ -342,15 +342,15 @@ Judge 1:<br>
     <td>R</td>
     <td>N</td>
     <td>N</td>
-    <td>R</td>
+    <td>N</td>
   </tr>
   <tr>
     <td>7</td>
-    <td>N</td>
+    <td>R</td>
     <td>R</td>
     <td>N</td>
     <td>N</td>
-    <td>N</td>
+    <td>R</td>
   </tr>
   <tr>
     <td>8</td>
@@ -363,7 +363,7 @@ Judge 1:<br>
   <tr>
     <td>9</td>
     <td>N</td>
-    <td>N</td>
+    <td>R</td>
     <td>N</td>
     <td>N</td>
     <td>N</td>
