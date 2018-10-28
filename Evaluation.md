@@ -263,9 +263,8 @@ Judge 2:
 
 Clear judgment **guidelines** had been set up before judging the relevance of the search results:
 * The queries request a particular song (the exact song is trivially deemed relevant).
-* Any cover is deemed relevant (Whether it is covered by some independent artist, TV show or from a movie).
-* Remixes are also deemed relevant.
-* All other results are non-relevant results.
+* Any cover or remix is deemed relevant (whether it is covered by some independent artist, band, TV show or movie).
+* All other results are assumed non-relevant results.
 
 ## Kappa Score
 The Kappa score for the judges is (P_A-P_E)/(1-P_E) = (1-0.5968)/1-0.5968) = 1<br>
@@ -283,6 +282,8 @@ The precision@10 averaged over five information needs comes down to 0.28. This s
 
 ## Ranking Optimization
 ?????????   Change the ranking of your system, compute the average precision at 10 using your 5 queries, compare the results to your old system, and EXPLAIN what is going on.  ???????????
+
+## Evaluation after Ranking Optimization
  
 ## Conclusion
 These results are not the greatest in terms of the absolute effectiveness of the system. This is partly due the short queries in comparison of the large lyrics we search in (It happens frequently that some words from the query occur in lyrics without being very descriptive for the song) and the domain in which we search (often only a small set of songs satisfy the information need). However, with faceted search capabilities, the amount of returned  false positives can be minimized, which most of the time helps the system in finding the desired results. 
