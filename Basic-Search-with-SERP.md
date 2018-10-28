@@ -1,5 +1,6 @@
 ## Introduction
 In this section we discuss two major parts of this project. It provides a general description of the user interface and explains the underlying implementation of the Moogle search engine. We restrict ourselves here to the basic Google-like search capabilities (as noted in part 1 of the assignment). More advanced features, such as **multi-field search**, **word clouds**, **timelines** and **faceted search**, will be discussed in follow-up sections.
+Throughout this wiki, we use the "Eminem" and "Lose yourself" queries as a running example to explain the workings of the system.
 
 ## Layout and search capabilities
 The Moogle search engine consists of three main pages: the **homepage**, the **search engine result page** (SERP) and the individual **song pages**. On the homepage, three search fields can be used to start the search interaction (figure 1):
