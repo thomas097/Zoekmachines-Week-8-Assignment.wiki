@@ -47,7 +47,7 @@ Having discussed the general UI of the Moogle search engine, we devote the remai
     "size": N
 }
 ```
-**Figure 5**: A simplified version of the query. Note that the additional fields and aggregations (used for faceted search) are left out. In the current implementation, N is set to 10.
+**Figure 5**: A simplified version of the query. Note that the additional fields and aggregations (used for faceted search) are left out. In the basic search setting, N would be set to 10 (that is, ten results are displayed on the SERP).
 
 By default, the query in figure 5 has Boolean OR semantics, meaning that not all words have to occur in a song to match the query). In section 2 we describe a way of changing this behavior to optimize results to be more in line with the expectations of the user.
 
